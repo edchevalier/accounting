@@ -1,0 +1,16 @@
+name: accounting
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - postgresql
+  - pip:
+      - streamlit>=1.32.0
+      - psycopg2-binary>=2.9.9
+      - pandas>=2.2.0
+      - plotly>=5.18.0
+      - python-dotenv>=1.0.0
+      - pytest>=8.0.0
+      - pytest-cov>=4.1.0
