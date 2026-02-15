@@ -1,0 +1,755 @@
+Date de comptabilisation;Libelle simplifie;Libelle operation;Reference;Informations complementaires;Type operation;Categorie;Sous categorie;Debit;Credit;Date operation;Date de valeur;Pointage operation
+01/10/2024;BODEGON;CB EL BODEGON ROCK FACT 290924;;;Carte bancaire;Alimentation;Restaurant;-15.00;;29/09/2024;01/10/2024;0
+01/10/2024;MONOP BORDEAUX;CB MONOP BORDEAUX FACT 280924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-3.75;;28/09/2024;01/10/2024;0
+01/10/2024;E.LECLERC;CB E.LECLERC WEB FACT 280924;;;Carte bancaire;Alimentation;Hyper/supermarche;-69.01;;28/09/2024;01/10/2024;0
+01/10/2024;DECAT;CB DECAT FACT 270924;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-52.00;;27/09/2024;01/10/2024;0
+30/09/2024;boulangerie de;CB boulangerie de FACT 280924;;;Carte bancaire;Alimentation;Alimentation - autre;-17.09;;28/09/2024;30/09/2024;0
+30/09/2024;QU4TRE QU4RTS;CB QU4TRE QU4RTS FACT 280924;;;Carte bancaire;Alimentation;Alimentation - autre;-2.00;;28/09/2024;30/09/2024;0
+30/09/2024;TENNIS CLUB;CB TENNIS CLUB FACT 280924;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-13.00;;28/09/2024;30/09/2024;0
+30/09/2024;BIOCOOP RIVE DR;CB BIOCOOP RIVE DR FACT 280924;;;Carte bancaire;Alimentation;Hyper/supermarche;-39.72;;28/09/2024;30/09/2024;0
+30/09/2024;Zettle PROSHOP;CB Zettle PROSHOP FACT 280924;;;Carte bancaire;Alimentation;Petit commercant;-22.00;;28/09/2024;30/09/2024;0
+30/09/2024;ADEO LEROY MERL;CB ADEO LEROY MERL FACT 280924;;;Carte bancaire;Logement - maison;Travaux - Entretien;-10.80;;28/09/2024;30/09/2024;0
+30/09/2024;BOULANGERIE;CB BOULANGERIE FACT 280924;;;Carte bancaire;Alimentation;Alimentation - autre;-3.00;;28/09/2024;30/09/2024;0
+30/09/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 280924;;;Carte bancaire;Alimentation;Petit commercant;-8.87;;28/09/2024;30/09/2024;0
+30/09/2024;L IMPERTINENCE;CB L IMPERTINENCE FACT 270924;;;Carte bancaire;Shopping et services;Coiffeurs et soins du corps;-27.00;;27/09/2024;30/09/2024;0
+30/09/2024;APPLE.COM/BILL;CB APPLE.COM/BILL FACT 270924;;;Carte bancaire;Loisirs et vacances;Video, Musique et jeux;-39.99;;27/09/2024;30/09/2024;0
+30/09/2024;APPLE.COM/BILL;CB APPLE.COM/BILL FACT 270924;;;Carte bancaire;Loisirs et vacances;Video, Musique et jeux;-2.99;;27/09/2024;30/09/2024;0
+30/09/2024;ATELIER POP;CB ATELIER POP FACT 260924;;;Carte bancaire;Loisirs et vacances;Bar;-11.00;;26/09/2024;30/09/2024;0
+30/09/2024;UGC RESERVATION;CB UGC RESERVATION FACT 260924;;;Carte bancaire;Loisirs et vacances;Expo, musee, cinema;-8.00;;26/09/2024;30/09/2024;0
+28/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 260924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;26/09/2024;28/09/2024;0
+28/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 260924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.80;;26/09/2024;28/09/2024;0
+28/09/2024;LE MUSHROOM CAF;CB LE MUSHROOM CAF FACT 260924;;;Carte bancaire;Alimentation;Restaurant;-24.00;;26/09/2024;28/09/2024;0
+28/09/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 250924;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;25/09/2024;28/09/2024;0
+27/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 250924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;25/09/2024;27/09/2024;0
+27/09/2024;SHABADA;CB SHABADA FACT 250924;;;Carte bancaire;Alimentation;Restaurant;-23.20;;25/09/2024;27/09/2024;0
+27/09/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 250924;;;Carte bancaire;Alimentation;Hyper/supermarche;-18.74;;25/09/2024;27/09/2024;0
+27/09/2024;LA DISTILLERIE;CB CARNAVAL CAFE FACT 250924;;;Carte bancaire;Loisirs et vacances;Bar;-20.00;;25/09/2024;27/09/2024;0
+27/09/2024;RAJESWARY;CB RAJESWARY FACT 240924;;;Carte bancaire;Alimentation;Restauration rapide;-12.90;;24/09/2024;27/09/2024;0
+26/09/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2427017K10049537;SALAIRE 09 2024-03-000772030011701 602720;Virement recu;Revenus et rentrees d'argent;Salaires;;+1281.83;26/09/2024;26/09/2024;0
+26/09/2024;SAS BARGER;CB SAS BARGER FACT 240924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-12.50;;24/09/2024;26/09/2024;0
+25/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 230924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;23/09/2024;25/09/2024;0
+24/09/2024;SUMUP SKALDIC;CB SUMUP SKALDIC FACT 220924;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-5.00;;22/09/2024;24/09/2024;0
+24/09/2024;SUMUP SKALDIC;CB SUMUP SKALDIC FACT 220924;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-2.00;;22/09/2024;24/09/2024;0
+24/09/2024;LILA AND THE BA;CB LILA AND THE BA FACT 220924;;;Carte bancaire;Loisirs et vacances;Bar;-9.00;;22/09/2024;24/09/2024;0
+24/09/2024;LE PASSAGE;CB LE PASSAGE FACT 220924;;;Carte bancaire;Alimentation;Restauration rapide;-12.50;;22/09/2024;24/09/2024;0
+24/09/2024;LE BOULOT CAMPA;CB LE BOULOT CAMPA FACT 220924;;;Carte bancaire;Alimentation;Alimentation - autre;-1.20;;22/09/2024;24/09/2024;0
+24/09/2024;LE COMPTOIR;CB LE COMPTOIR FACT 210924;;;Carte bancaire;Alimentation;Restaurant;-8.00;;21/09/2024;24/09/2024;0
+23/09/2024;WELDOM BX Brico;CB WELDOM BX Brico FACT 210924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-51.34;;21/09/2024;23/09/2024;0
+23/09/2024;SHOTGUN ONYXIO;CB SHOTGUN ONYXIO FACT 210924;;;Carte bancaire;Loisirs et vacances;Expo, musee, cinema;-29.79;;21/09/2024;23/09/2024;0
+23/09/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 200924;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;20/09/2024;23/09/2024;0
+23/09/2024;PONY SA TX673N;CB PONY SA TX673N FACT 200924;;;Carte bancaire;Logement - maison;Ameublement et appareil;-3.60;;20/09/2024;23/09/2024;0
+23/09/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 200924;;;Carte bancaire;Alimentation;Hyper/supermarche;-9.91;;20/09/2024;23/09/2024;0
+23/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 200924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.20;;20/09/2024;23/09/2024;0
+23/09/2024;LA PIZZ;CB LA PIZZ FACT 190924;;;Carte bancaire;Alimentation;Restauration rapide;-19.00;;19/09/2024;23/09/2024;0
+21/09/2024;LE MUSHROOM CAF;CB LE MUSHROOM CAF FACT 200924;;;Carte bancaire;Alimentation;Restaurant;-16.00;;20/09/2024;21/09/2024;0
+21/09/2024;HELLOASSO PAIE;CB HELLOASSO PAIE FACT 190924;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-28.80;;19/09/2024;21/09/2024;0
+21/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 190924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;19/09/2024;21/09/2024;0
+21/09/2024;KUBO CANTEEN;CB KUBO CANTEEN FACT 190924;;;Carte bancaire;Alimentation;Alimentation - autre;-18.50;;19/09/2024;21/09/2024;0
+20/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 180924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;18/09/2024;20/09/2024;0
+20/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 180924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.40;;18/09/2024;20/09/2024;0
+20/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 180924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;18/09/2024;20/09/2024;0
+20/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 180924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.80;;18/09/2024;20/09/2024;0
+19/09/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2426317K10188242;LOYER BORDEAUX SEPTEMBRE 2024-19092024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+300.00;19/09/2024;19/09/2024;0
+19/09/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2426317K10188184;PRET ETUDES UCO LICENCE RBT SEPTEMBRE-19092024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+111.00;19/09/2024;19/09/2024;0
+19/09/2024;CB LECYCLO.COM;CB LECYCLO.COM;;DONT FRAIS DE COMM.    0,00 EUR-;Carte bancaire;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+319.99;19/09/2024;19/09/2024;0
+19/09/2024;WILLIS TOWERS WATSON F;VIR SEPA WILLIS TOWERS WATSON F;2426317K10038217;0000000130917793;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+12.23;19/09/2024;19/09/2024;0
+19/09/2024;SFR;PRLV SFR FIXE ADSL;2426017G10454651;2426017G10454651-;Prelevement;Logement - maison;Internet et telephonie;-24.98;;19/09/2024;19/09/2024;0
+19/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 170924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;17/09/2024;19/09/2024;0
+18/09/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 160924;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;16/09/2024;18/09/2024;0
+18/09/2024;FEDERATION FRANCAISE DES CLUBS ALPINS ET DE MONTAGNE;CB FFCAM FACT 160924;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-72.95;;16/09/2024;18/09/2024;0
+18/09/2024;BRICO FLOKEV;CB BRICO FLOKEV FACT 150924;;;Carte bancaire;Alimentation;Hyper/supermarche;-4.85;;15/09/2024;18/09/2024;0
+17/09/2024;GOCARDLESS SAS;VIR SEPA GOCARDLESS SAS;2426017K10456901;Facture 2047776-C-0000SBHWCG79;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+82.19;17/09/2024;17/09/2024;0
+17/09/2024;UMI YAMA;CB UMI YAMA FACT 150924;;;Carte bancaire;Alimentation;Restaurant;-30.90;;15/09/2024;17/09/2024;0
+17/09/2024;Groupe SEB Reta;CB Groupe SEB Reta FACT 150924;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-55.08;;15/09/2024;17/09/2024;0
+17/09/2024;E.LECLERC;CB E.LECLERC WEB FACT 140924;;;Carte bancaire;Alimentation;Hyper/supermarche;-42.96;;14/09/2024;17/09/2024;0
+16/09/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;16/09/2024;16/09/2024;0
+16/09/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;16/09/2024;16/09/2024;0
+16/09/2024;Comtesse Bordea;CB Comtesse Bordea FACT 150924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-31.20;;15/09/2024;16/09/2024;0
+16/09/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 140924;;;Carte bancaire;Alimentation;Petit commercant;-1.85;;14/09/2024;16/09/2024;0
+16/09/2024;LAGOM;CB LAGOM FACT 140924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-26.50;;14/09/2024;16/09/2024;0
+16/09/2024;TAVERNE DE TALE;CB TAVERNE DE TALE FACT 130924;;;Carte bancaire;Alimentation;Restaurant;-23.10;;13/09/2024;16/09/2024;0
+16/09/2024;BODEGON;CB EL BODEGON ROCK FACT 120924;;;Carte bancaire;Alimentation;Restaurant;-15.00;;12/09/2024;16/09/2024;0
+16/09/2024;GLUCK;CB GLUCK FACT 120924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-13.90;;12/09/2024;16/09/2024;0
+16/09/2024;OTTAWA;CB OTTAWA FACT 120924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-8.80;;12/09/2024;16/09/2024;0
+14/09/2024;MEDG SANTE;CB MEDG SANTE FACT 120924;;;Carte bancaire;Sante;Consultation medicale;-12.23;;12/09/2024;14/09/2024;0
+14/09/2024;BODEGON;CB EL BODEGON ROCK FACT 120924;;;Carte bancaire;Alimentation;Restaurant;-16.00;;12/09/2024;14/09/2024;0
+13/09/2024;CHLOE LECOMTE;VIR INST CHLOE LECOMTE;;Paylib CEnpYBRayc                  DU 2024-09-13 A 10:14:18           SAINT CYR-VIREMENT VERS CHLOE LECOMTE;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-18.32;;13/09/2024;13/09/2024;0
+13/09/2024;COPYRIGHT;CB COPYRIGHT FACT 100924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-4.95;;10/09/2024;13/09/2024;0
+13/09/2024;GL BORDEAUX;CB GL BORDEAUX FACT 100924;;;Carte bancaire;Alimentation;Hyper/supermarche;-50.00;;10/09/2024;13/09/2024;0
+12/09/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2425617K10229267;BUDGET ALIMENTATION SEPTEMBRE 2024-11092024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+300.00;12/09/2024;12/09/2024;0
+12/09/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 100924;;;Carte bancaire;Alimentation;Petit commercant;-15.55;;10/09/2024;12/09/2024;0
+12/09/2024;RAJESWARY;CB RAJESWARY FACT 090924;;;Carte bancaire;Alimentation;Restauration rapide;-12.90;;09/09/2024;12/09/2024;0
+11/09/2024;FANNY;VIR INST FANNY;;Paylib CEnz6qRtWW                  DU 2024-09-11 A 17:29:51           CADEAU BESLOT-VIREMENT VERS FANNY;Virement;Shopping et services;Cadeaux et dons;-7.00;;11/09/2024;11/09/2024;0
+11/09/2024;LA DISTILLERIE;CB CARNAVAL CAFE FACT 090924;;;Carte bancaire;Loisirs et vacances;Bar;-4.20;;09/09/2024;11/09/2024;0
+10/09/2024;AVIVA;PRLV Abeille IARD et Sante;2425017G11499976;2425017G11499976-;Prelevement;Banque et assurances;Banque et assurance - autre;-6.03;;10/09/2024;10/09/2024;0
+10/09/2024;LIBRAIRIE MOLLAT;CB LIBRAIRIE MOLLA FACT 070924;;;Carte bancaire;Loisirs et vacances;Livres, Magazines;-28.40;;07/09/2024;10/09/2024;0
+09/09/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2425017G10202184;2425017G10202184-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;09/09/2024;09/09/2024;0
+09/09/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2425017G10602019;2425017G10602019-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;09/09/2024;09/09/2024;0
+09/09/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2425017K11464226;PRET CANADA ETUDES-06052023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+127.08;09/09/2024;09/09/2024;0
+09/09/2024;PONY SA T8Z64J;CB PONY SA T8Z64J FACT 070924;;;Carte bancaire;Logement - maison;Ameublement et appareil;-3.60;;07/09/2024;09/09/2024;0
+09/09/2024;UBB BILLETERIE;CB UBB BILLETERIE FACT 070924;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-40.00;;07/09/2024;09/09/2024;0
+09/09/2024;FOOD UP;CB FOOD UP FACT 070924;;;Carte bancaire;Alimentation;Alimentation - autre;-9.60;;07/09/2024;09/09/2024;0
+09/09/2024;TIER FR RIDE;CB TIER FR RIDE FACT 070924;;;Carte bancaire;Transports;Trains, avions et ferrys;-3.60;;07/09/2024;09/09/2024;0
+09/09/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 060924;;;Carte bancaire;Alimentation;Hyper/supermarche;-49.68;;06/09/2024;09/09/2024;0
+09/09/2024;ORIGINE BK;CB ORIGINE BK FACT 050924;;;Carte bancaire;Alimentation;Restauration rapide;-11.00;;05/09/2024;09/09/2024;0
+09/09/2024;FOOD STORE CAFE;CB L'INTENDANCE FACT 050924;;;Carte bancaire;Alimentation;Restaurant;-16.20;;05/09/2024;09/09/2024;0
+07/09/2024;DES AUGUSTIN;CB DES AUGUSTIN FACT 060924;;;Carte bancaire;Loisirs et vacances;Bar;-25.00;;06/09/2024;07/09/2024;0
+07/09/2024;afk distributio;CB afk distributio FACT 040924;;;Carte bancaire;Shopping et services;Shopping et services - autre;-2.63;;04/09/2024;07/09/2024;0
+07/09/2024;ZETA;CB ZETA FACT 040924;;;Carte bancaire;Shopping et services;Vetements et chaussures;-155.00;;04/09/2024;07/09/2024;0
+06/09/2024;M FEDEVIEILLE GILDA;VIR INST M FEDEVIEILLE GILDA;2425017I40091650;Paylib BPQIpCiYYX apero-Virement vers Edouard Chevalier;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+26.50;06/09/2024;06/09/2024;0
+06/09/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2424917K10484108;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+86.00;06/09/2024;06/09/2024;0
+06/09/2024;TRENTU STUDENT;CB TRENTU STUDENT FACT 040924;;;Carte bancaire;Education et famille;Scolarite et etudes;-75.60;;04/09/2024;06/09/2024;0
+06/09/2024;PAYPATH SERV FE;CB PAYPATH SERV FE FACT 040924;;;Carte bancaire;Education et famille;Scolarite et etudes;-2.01;;04/09/2024;06/09/2024;0
+06/09/2024;OOMJI;CB OOMJI FACT 030924;;;Carte bancaire;Alimentation;Restauration rapide;-32.90;;03/09/2024;06/09/2024;0
+06/09/2024;BODEGON;CB EL BODEGON ROCK FACT 030924;;;Carte bancaire;Alimentation;Restaurant;-12.50;;03/09/2024;06/09/2024;0
+06/09/2024;Leboncoin;CB Leboncoin FACT 030924;;;Carte bancaire;Alimentation;Hyper/supermarche;-20.98;;03/09/2024;06/09/2024;0
+06/09/2024;WHIRLPOOL FRANC;CB WHIRLPOOL FRANC FACT 010924;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-47.54;;01/09/2024;06/09/2024;0
+05/09/2024;PRIXTEL;PRLV PRIXTEL;2424817G10651479;2424817G10651479-;Prelevement;Logement - maison;Internet et telephonie;-10.98;;05/09/2024;05/09/2024;0
+05/09/2024;ENGIE;PRLV ENGIE ENGIE;2424817G10830452;2424817G10830452-;Prelevement;Logement - maison;Energie eau, gaz, electricite, fioul;-64.00;;05/09/2024;05/09/2024;0
+05/09/2024;UGC;PRLV UGC ILLIMITE;2424717G12598800;2424717G12598800-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;05/09/2024;05/09/2024;0
+05/09/2024;GC RE ILEK;PRLV GC RE ILEK;2424817G10691250;2424817G10691250-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/09/2024;05/09/2024;0
+05/09/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2424817K11137513;2222909ACHEVALIER   082024ME-47718675V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+342.97;05/09/2024;05/09/2024;0
+05/09/2024;NATURALIA;CB 3982 NATURALIA FACT 030924;;;Carte bancaire;Alimentation;Hyper/supermarche;-24.24;;03/09/2024;05/09/2024;0
+05/09/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 030924;;;Carte bancaire;Transports;Transports en commun;-15.00;;03/09/2024;05/09/2024;0
+05/09/2024;AU BISTRO;CB RESTORANT GOLF FACT 030924;;;Carte bancaire;Alimentation;Restaurant;-12.00;;03/09/2024;05/09/2024;0
+04/09/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2424717G10804989;2424717G10804989-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;04/09/2024;04/09/2024;0
+04/09/2024;SN BRUDIS;CB SN BRUDIS FACT 020924;;;Carte bancaire;Alimentation;Hyper/supermarche;-1.52;;02/09/2024;04/09/2024;0
+04/09/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 020924;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;02/09/2024;04/09/2024;0
+04/09/2024;E.LECLERC;CB E.LECLERC WEB FACT 020924;;;Carte bancaire;Alimentation;Hyper/supermarche;-46.67;;02/09/2024;04/09/2024;0
+04/09/2024;Leboncoin;CB Leboncoin FACT 020924;;;Carte bancaire;Alimentation;Hyper/supermarche;-100.00;;02/09/2024;04/09/2024;0
+02/09/2024;THEO;VIR INST THEO;;Paylib CEn4y47gbE                  DU 2024-09-02 A 22:10:04           ELECTROMENAGER COLOC-VIREMENT VERS THEO;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-195.00;;02/09/2024;02/09/2024;0
+02/09/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2424617K10608465;BUDGET ALIMENTATION AOUT 2024-31082024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+300.00;02/09/2024;02/09/2024;0
+02/09/2024;CULTURA;CB CULTURA FACT 310824;;;Carte bancaire;Loisirs et vacances;Livres, Magazines;-39.80;;31/08/2024;02/09/2024;0
+02/09/2024;WELDOM BX Brico;CB WELDOM BX Brico FACT 310824;;;Carte bancaire;Shopping et services;Shopping et services - autre;-58.00;;31/08/2024;02/09/2024;0
+02/09/2024;antares;CB antares FACT 310824;;;Carte bancaire;Loisirs et vacances;Bar;-15.00;;31/08/2024;02/09/2024;0
+02/09/2024;LMFR MERIGNAC;CB LMFR MERIGNAC FACT 310824;;;Carte bancaire;Logement - maison;Travaux - Entretien;-43.63;;31/08/2024;02/09/2024;0
+02/09/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 310824;;;Carte bancaire;Alimentation;Petit commercant;-37.95;;31/08/2024;02/09/2024;0
+02/09/2024;LS IBOAT;CB LS IBOAT FACT 310824;;;Carte bancaire;Loisirs et vacances;Bar;-12.00;;31/08/2024;02/09/2024;0
+02/09/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 300824;;;Carte bancaire;Alimentation;Hyper/supermarche;-14.56;;30/08/2024;02/09/2024;0
+02/09/2024;CARREFOUR EXPRE;CB CARREFOUR EXPRE FACT 300824;;;Carte bancaire;Alimentation;Hyper/supermarche;-6.80;;30/08/2024;02/09/2024;0
+31/08/2024;AV BOW BAR 2;CB AV BOW BAR 2 FACT 290824;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-15.80;;29/08/2024;31/08/2024;0
+31/08/2024;AV BOWL ACC 2;CB AV BOWL ACC 2 FACT 290824;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-4.80;;29/08/2024;31/08/2024;0
+31/08/2024;AV BOWL ACC 1;CB AV BOWL ACC 1 FACT 290824;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-4.80;;29/08/2024;31/08/2024;0
+31/08/2024;ROMCLARA;CB COSY TACOS FACT 290824;;;Carte bancaire;Alimentation;Restauration rapide;-10.60;;29/08/2024;31/08/2024;0
+31/08/2024;LES CAPUS;CB LES CAPUS FACT 290824;;;Carte bancaire;Alimentation;Alimentation - autre;-7.30;;29/08/2024;31/08/2024;0
+31/08/2024;RAJESWARY;CB RAJESWARY FACT 280824;;;Carte bancaire;Alimentation;Restauration rapide;-25.80;;28/08/2024;31/08/2024;0
+30/08/2024;LMFR MERIGNAC;CB LMFR MERIGNAC FACT 280824;;;Carte bancaire;Logement - maison;Travaux - Entretien;-16.60;;28/08/2024;30/08/2024;0
+30/08/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 280824;;;Carte bancaire;Transports;Transports en commun;-1.90;;28/08/2024;30/08/2024;0
+30/08/2024;BRICO FLOKEV;CB BRICO FLOKEV FACT 270824;;;Carte bancaire;Alimentation;Hyper/supermarche;-6.99;;27/08/2024;30/08/2024;0
+29/08/2024;AU BISTRO;CB RESTORANT GOLF FACT 270824;;;Carte bancaire;Alimentation;Restaurant;-12.00;;27/08/2024;29/08/2024;0
+29/08/2024;LES CAPUS;CB LES CAPUS FACT 270824;;;Carte bancaire;Alimentation;Alimentation - autre;-12.20;;27/08/2024;29/08/2024;0
+28/08/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2424117K10048438;SALAIRE 08 2024-03-000772030009901 594565;Virement recu;Revenus et rentrees d'argent;Salaires;;+1163.64;28/08/2024;28/08/2024;0
+28/08/2024;SN BRUDIS;CB SN BRUDIS FACT 260824;;;Carte bancaire;Alimentation;Hyper/supermarche;-2.00;;26/08/2024;28/08/2024;0
+28/08/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 260824;;;Carte bancaire;Alimentation;Hyper/supermarche;-6.79;;26/08/2024;28/08/2024;0
+28/08/2024;TBM VELO BOUTIQ;CB TBM VELO BOUTIQ FACT 260824;;;Carte bancaire;Transports;Transports en commun;-1.50;;26/08/2024;28/08/2024;0
+28/08/2024;PHARMACIE VICTO;CB PHARMACIE VICTO FACT 260824;;;Carte bancaire;Sante;Pharmacie;-2.98;;26/08/2024;28/08/2024;0
+27/08/2024;ENGIE;PRLV ENGIE ENGIE;2423917G10068063;2423917G10068063-;Prelevement;Logement - maison;Energie eau, gaz, electricite, fioul;-48.15;;27/08/2024;27/08/2024;0
+27/08/2024;CENTURY 21 CABINET ROL;VIR SEPA CENTURY 21 CABINET ROL;2423917K10535447;Vrt Rembt Depot de Garantie-20240826-CHEVALIER Edouard-L001889;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+207.70;27/08/2024;27/08/2024;0
+27/08/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 250824;;;Carte bancaire;Alimentation;Hyper/supermarche;-11.19;;25/08/2024;27/08/2024;0
+27/08/2024;LES CAPUS;CB LES CAPUS FACT 250824;;;Carte bancaire;Alimentation;Alimentation - autre;-5.40;;25/08/2024;27/08/2024;0
+27/08/2024;PARIS KEBAB;CB PARIS KEBAB FACT 240824;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;24/08/2024;27/08/2024;0
+26/08/2024;CGF17065PAUL3;CB CGF17065PAUL3 FACT 240824;;;Carte bancaire;Alimentation;Restauration rapide;-13.75;;24/08/2024;26/08/2024;0
+26/08/2024;MAMP Mobilites;CB MAMP Mobilites FACT 230824;;;Carte bancaire;Transports;Transports en commun;-1.70;;23/08/2024;26/08/2024;0
+26/08/2024;ANTALYA KEBAB;CB ANTALYA KEBAB FACT 230824;;;Carte bancaire;Alimentation;Restauration rapide;-16.00;;23/08/2024;26/08/2024;0
+26/08/2024;Le Bon Air;CB Le Bon Air FACT 230824;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;23/08/2024;26/08/2024;0
+24/08/2024;LE PETIT OYSTER;CB LE PETIT OYSTER FACT 220824;;;Carte bancaire;Alimentation;Restauration rapide;-119.00;;22/08/2024;24/08/2024;0
+24/08/2024;DOM DE SOUVIOU;CB DOM DE SOUVIOU FACT 210824;;;Carte bancaire;Alimentation;Hyper/supermarche;-54.00;;21/08/2024;24/08/2024;0
+22/08/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2423517K10162086;PRET ETUDES UCO LICENCE RBT AOUT-22082024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+111.00;22/08/2024;22/08/2024;0
+22/08/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2423517K10161827;LOYER AOUT LOGEMENT RUE CHARETTE et COURS DE LARGONNE-22082024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+500.00;22/08/2024;22/08/2024;0
+21/08/2024;FAYA;CB FAYA FACT 180824;;;Carte bancaire;Loisirs et vacances;Bar;-3.50;;18/08/2024;21/08/2024;0
+20/08/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2423317K10127604;2222909ACHEVALIER   200824JO-47442383V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+1255.92;20/08/2024;20/08/2024;0
+20/08/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2423317K10126092;2222909ACHEVALIER   200824JO-47442384V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+299.94;20/08/2024;20/08/2024;0
+19/08/2024;SFR;PRLV SFR FIXE ADSL;2422817G10148789;2422817G10148789-;Prelevement;Logement - maison;Internet et telephonie;-25.99;;19/08/2024;19/08/2024;0
+19/08/2024;RTM;CB RTM FACT 170824;;;Carte bancaire;Transports;Transports en commun;-1.80;;17/08/2024;19/08/2024;0
+19/08/2024;H24 ALIMENTATIO;CB H24 ALIMENTATIO FACT 170824;;;Carte bancaire;Alimentation;Restauration rapide;-6.00;;17/08/2024;19/08/2024;0
+19/08/2024;KOMPO;CB KOMPO FACT 170824;;;Carte bancaire;Alimentation;Restauration rapide;-14.90;;17/08/2024;19/08/2024;0
+19/08/2024;LES CAPUS;CB LES CAPUS FACT 170824;;;Carte bancaire;Alimentation;Alimentation - autre;-4.20;;17/08/2024;19/08/2024;0
+19/08/2024;WELDOM BX Brico;CB WELDOM BX Brico FACT 160824;;;Carte bancaire;Shopping et services;Shopping et services - autre;-60.10;;16/08/2024;19/08/2024;0
+19/08/2024;PONY SA ME5HDE;CB PONY SA ME5HDE FACT 160824;;;Carte bancaire;Logement - maison;Ameublement et appareil;-2.26;;16/08/2024;19/08/2024;0
+17/08/2024;TATAMI SUSHI;CB TATAMI SUSHI FACT 150824;;;Carte bancaire;Alimentation;Restauration rapide;-22.35;;15/08/2024;17/08/2024;0
+17/08/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 150824;;;Carte bancaire;Alimentation;Hyper/supermarche;-28.34;;15/08/2024;17/08/2024;0
+17/08/2024;LES CAPUS;CB LES CAPUS FACT 150824;;;Carte bancaire;Alimentation;Alimentation - autre;-3.60;;15/08/2024;17/08/2024;0
+17/08/2024;DECAT;CB DECAT FACT 150824;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-12.50;;15/08/2024;17/08/2024;0
+16/08/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;16/08/2024;16/08/2024;0
+16/08/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;16/08/2024;16/08/2024;0
+16/08/2024;MAMA DUMPING;CB MAMA DUMPING FACT 140824;;;Carte bancaire;Alimentation;Restaurant;-24.40;;14/08/2024;16/08/2024;0
+16/08/2024;CAJOU CAFFE;CB CAJOU CAFFE FACT 140824;;;Carte bancaire;Loisirs et vacances;Bar;-17.00;;14/08/2024;16/08/2024;0
+16/08/2024;BlaBlaCar Bus;CB BlaBlaCar Bus FACT 140824;;;Carte bancaire;Transports;Trains, avions et ferrys;-56.98;;14/08/2024;16/08/2024;0
+16/08/2024;BlaBlaCar Bus;CB BlaBlaCar Bus FACT 140824;;;Carte bancaire;Transports;Trains, avions et ferrys;-39.99;;14/08/2024;16/08/2024;0
+16/08/2024;BK WOK;CB BK WOK FACT 130824;;;Carte bancaire;Shopping et services;Shopping et services - autre;-10.00;;13/08/2024;16/08/2024;0
+15/08/2024;TENNIS CLUB;CB TENNIS CLUB FACT 130824;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-13.00;;13/08/2024;15/08/2024;0
+15/08/2024;SN BRUDIS;CB SN BRUDIS FACT 130824;;;Carte bancaire;Alimentation;Hyper/supermarche;-2.00;;13/08/2024;15/08/2024;0
+14/08/2024;WELDOM BX Brico;CB WELDOM BX Brico FACT 120824;;;Carte bancaire;Shopping et services;Shopping et services - autre;-34.59;;12/08/2024;14/08/2024;0
+14/08/2024;PHARMACIE VICTO;CB PHARMACIE VICTO FACT 120824;;;Carte bancaire;Sante;Pharmacie;-30.76;;12/08/2024;14/08/2024;0
+14/08/2024;LES CAPUS;CB LES CAPUS FACT 120824;;;Carte bancaire;Alimentation;Alimentation - autre;-6.90;;12/08/2024;14/08/2024;0
+14/08/2024;Leboncoin;CB Leboncoin FACT 120824;;;Carte bancaire;Alimentation;Hyper/supermarche;-100.00;;12/08/2024;14/08/2024;0
+13/08/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2422517K10419716;Chevalier Edouard/ALSYMBJ-23190076-6773169;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;13/08/2024;13/08/2024;0
+13/08/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2422517K10419711;Chevalier Edouard/ALSYMBJ-23190076-6773171;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;13/08/2024;13/08/2024;0
+13/08/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2422517K10419705;Chevalier Edouard/ALSYMBJ-23190076-6773170;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;13/08/2024;13/08/2024;0
+13/08/2024;LTL DISTRIBUTIO;CB LTL DISTRIBUTIO FACT 110824;;;Carte bancaire;Alimentation;Hyper/supermarche;-51.64;;11/08/2024;13/08/2024;0
+13/08/2024;DECAT;CB DECAT FACT 110824;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-57.20;;11/08/2024;13/08/2024;0
+13/08/2024;EMMAUS GIRONDE;CB EMMAUS GIRONDE FACT 110824;;;Carte bancaire;Shopping et services;Cadeaux et dons;-23.00;;11/08/2024;13/08/2024;0
+12/08/2024;AVIVA;PRLV Abeille IARD et Sante;2422217G10297152;2422217G10297152-;Prelevement;Banque et assurances;Banque et assurance - autre;-10.66;;12/08/2024;12/08/2024;0
+12/08/2024;IKEA BORDEAUX;CB IKEA BORDEAUX FACT 090824;;;Carte bancaire;Logement - maison;Ameublement et appareil;-89.86;;09/08/2024;12/08/2024;0
+12/08/2024;CARREFOUR CITY;CB CARREFOUR CITY FACT 090824;;;Carte bancaire;Alimentation;Hyper/supermarche;-21.18;;09/08/2024;12/08/2024;0
+10/08/2024;PARIS KEBAB;CB PARIS KEBAB FACT 080824;;;Carte bancaire;Alimentation;Restauration rapide;-7.50;;08/08/2024;10/08/2024;0
+09/08/2024;AU BISTRO;CB RESTORANT GOLF FACT 070824;;;Carte bancaire;Alimentation;Restaurant;-12.00;;07/08/2024;09/08/2024;0
+08/08/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2422117K11131575;PRET CANADA ETUDES-06052023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+127.08;08/08/2024;08/08/2024;0
+08/08/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 060824;;;Carte bancaire;Alimentation;Restauration rapide;-7.50;;06/08/2024;08/08/2024;0
+08/08/2024;TAVERNE DE TALE;CB TAVERNE DE TALE FACT 060824;;;Carte bancaire;Alimentation;Restaurant;-25.20;;06/08/2024;08/08/2024;0
+07/08/2024;M OU MME SEBASTIEN BESL;VIR INST M OU MME SEBASTIEN BESL;2422017I40076216;BESLOT VACANCES-VU42203VTT3G7T01;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+240.00;07/08/2024;07/08/2024;0
+07/08/2024;IMMOBILIER PIERRES BORDELAISES;IMMOBILIER PIERRES BORDELAISES;2422017BP0076946;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-1693.52;;07/08/2024;07/08/2024;0
+07/08/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2421917G10238148;2421917G10238148-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;07/08/2024;07/08/2024;0
+07/08/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2421917G10234042;2421917G10234042-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;07/08/2024;07/08/2024;0
+07/08/2024;SN BRUDIS;CB SN BRUDIS FACT 050824;;;Carte bancaire;Alimentation;Hyper/supermarche;-6.02;;05/08/2024;07/08/2024;0
+07/08/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 050824;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;05/08/2024;07/08/2024;0
+07/08/2024;CARREFOUR CITY;CB CARREFOUR CITY FACT 050824;;;Carte bancaire;Alimentation;Hyper/supermarche;-14.81;;05/08/2024;07/08/2024;0
+07/08/2024;MONDIAL RELAY;CB MONDIAL RELAY FACT 050824;;;Carte bancaire;Shopping et services;Poste et colis;-10.75;;05/08/2024;07/08/2024;0
+06/08/2024;PRIXTEL;PRLV PRIXTEL;2421817G10449587;2421817G10449587-;Prelevement;Logement - maison;Internet et telephonie;-5.99;;06/08/2024;06/08/2024;0
+06/08/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2421817K10617038;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+86.00;06/08/2024;06/08/2024;0
+05/08/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2421817K10430065;PRET ETUDES UCO LICENCE RBT JUILLET-03082024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+111.00;05/08/2024;05/08/2024;0
+05/08/2024;UGC;PRLV UGC ILLIMITE;2421517G12924084;2421517G12924084-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;05/08/2024;05/08/2024;0
+05/08/2024;IAM;PRLV Century 21 Cabinet Rollin;2421517G10294994;2421517G10294994-;Prelevement;Logement - maison;Logement - autre;-223.20;;05/08/2024;05/08/2024;0
+05/08/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2421517G13827026;2421517G13827026-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;05/08/2024;05/08/2024;0
+05/08/2024;GC RE ILEK;PRLV GC RE ILEK;2421517G11037400;2421517G11037400-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/08/2024;05/08/2024;0
+05/08/2024;BlaBlaCar;CB BlaBlaCar FACT 030824;;;Carte bancaire;Transports;Trains, avions et ferrys;-15.99;;03/08/2024;05/08/2024;0
+05/08/2024;PAIN PERDU;CB PAIN PERDU FACT 020824;;;Carte bancaire;Alimentation;Alimentation - autre;-6.00;;02/08/2024;05/08/2024;0
+05/08/2024;LE PAS SAGE;CB LE PAS SAGE FACT 020824;;;Carte bancaire;Loisirs et vacances;Bar;-5.80;;02/08/2024;05/08/2024;0
+05/08/2024;PIZZA CAPRI;CB PIZZA CAPRI FACT 020824;;;Carte bancaire;Alimentation;Restauration rapide;-11.00;;02/08/2024;05/08/2024;0
+05/08/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 010824;;;Carte bancaire;Alimentation;Restauration rapide;-9.00;;01/08/2024;05/08/2024;0
+03/08/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 010824;;;Carte bancaire;Alimentation;Restauration rapide;-10.40;;01/08/2024;03/08/2024;0
+03/08/2024;BOULANGERIE;CB BOULANGERIE FACT 010824;;;Carte bancaire;Alimentation;Alimentation - autre;-4.20;;01/08/2024;03/08/2024;0
+03/08/2024;BlaBlaCar;CB BlaBlaCar FACT 010824;;;Carte bancaire;Transports;Trains, avions et ferrys;-28.79;;01/08/2024;03/08/2024;0
+03/08/2024;LE 6 COIFFURE;CB LE 6 COIFFURE FACT 310724;;;Carte bancaire;Shopping et services;Coiffeurs et soins du corps;-19.00;;31/07/2024;03/08/2024;0
+02/08/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 310724;;;Carte bancaire;Alimentation;Restauration rapide;-2.20;;31/07/2024;02/08/2024;0
+02/08/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 310724;;;Carte bancaire;Alimentation;Restauration rapide;-8.20;;31/07/2024;02/08/2024;0
+01/08/2024;SN BRUDIS;CB SN BRUDIS FACT 300724;;;Carte bancaire;Alimentation;Hyper/supermarche;-5.38;;30/07/2024;01/08/2024;0
+01/08/2024;DECATHLON;CB DECATHLON 0251 FACT 300724;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-30.00;;30/07/2024;01/08/2024;0
+01/08/2024;LECYCLO.COM;CB LECYCLO.COM FACT 300724;;;Carte bancaire;Shopping et services;Shopping et services - autre;-319.99;;30/07/2024;01/08/2024;0
+31/07/2024;LAURA BEDUNEAU;VIR INST LAURA BEDUNEAU;;Paylib CEnEPFrY5F                  DU 2024-07-31 A 06:55:48           CADEAU FANNY-VIREMENT VERS LAURA BEDUNEAU;Virement;Shopping et services;Cadeaux et dons;-10.00;;31/07/2024;31/07/2024;0
+31/07/2024;SN BRUDIS;CB SN BRUDIS FACT 290724;;;Carte bancaire;Alimentation;Hyper/supermarche;-1.98;;29/07/2024;31/07/2024;0
+31/07/2024;BOULANGERIE;CB BOULANGERIE FACT 290724;;;Carte bancaire;Alimentation;Alimentation - autre;-6.70;;29/07/2024;31/07/2024;0
+31/07/2024;CARREFOUR CITY;CB CARREFOUR CITY FACT 290724;;;Carte bancaire;Alimentation;Hyper/supermarche;-21.64;;29/07/2024;31/07/2024;0
+29/07/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2421117K10026252;SALAIRE 07 2024-03-000772030008301 586408;Virement recu;Revenus et rentrees d'argent;Salaires;;+1203.69;29/07/2024;29/07/2024;0
+27/07/2024;M LAURENT JEANNIERE;VIR INST M LAURENT JEANNIERE;2420917I40024191;Paylib BFtUSkj6GO video+canape/2-VU42092BKT307B01;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+165.00;27/07/2024;27/07/2024;0
+27/07/2024;FOURNIL BELCIER;CB FOURNIL BELCIER FACT 250724;;;Carte bancaire;Alimentation;Alimentation - autre;-7.95;;25/07/2024;27/07/2024;0
+27/07/2024;ZETTLE MARINA;CB ZETTLE MARINA FACT 250724;;;Carte bancaire;Sante;Consultation medicale;-52.00;;25/07/2024;27/07/2024;0
+26/07/2024;BOULANGERIE;CB BOULANGERIE FACT 240724;;;Carte bancaire;Alimentation;Alimentation - autre;-5.60;;24/07/2024;26/07/2024;0
+26/07/2024;SN BRUDIS;CB SN BRUDIS FACT 240724;;;Carte bancaire;Alimentation;Hyper/supermarche;-4.37;;24/07/2024;26/07/2024;0
+26/07/2024;DES AUGUSTIN;CB DES AUGUSTIN FACT 240724;;;Carte bancaire;Loisirs et vacances;Bar;-17.00;;24/07/2024;26/07/2024;0
+26/07/2024;CARREFOUR CITY;CB CARREFOUR CITY FACT 240724;;;Carte bancaire;Alimentation;Hyper/supermarche;-3.84;;24/07/2024;26/07/2024;0
+26/07/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 230724;;;Carte bancaire;Alimentation;Restauration rapide;-0.25;;23/07/2024;26/07/2024;0
+25/07/2024;SN BRUDIS;CB SN BRUDIS FACT 230724;;;Carte bancaire;Alimentation;Hyper/supermarche;-4.97;;23/07/2024;25/07/2024;0
+25/07/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 220724;;;Carte bancaire;Alimentation;Restauration rapide;-9.00;;22/07/2024;25/07/2024;0
+23/07/2024;THEO;VIR INST THEO;;Paylib CEnkWWjj7E                  DU 2024-07-23 A 16:01:53           LACANAU-VIREMENT VERS THEO;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-41.00;;23/07/2024;23/07/2024;0
+23/07/2024;AUX CHANTIERS;CB AUX CHANTIERS FACT 210724;;;Carte bancaire;Alimentation;Restaurant;-9.00;;21/07/2024;23/07/2024;0
+23/07/2024;LE MAGASIN GENE;CB LE MAGASIN GENE FACT 210724;;;Carte bancaire;Alimentation;Restaurant;-17.00;;21/07/2024;23/07/2024;0
+23/07/2024;LA BRASSERIE CANAULAISE ET LE BEFOR;CB BRASS CANAULAIS FACT 200724;;;Carte bancaire;Alimentation;Restaurant;-30.80;;20/07/2024;23/07/2024;0
+22/07/2024;ASLAN BERLINER;CB ASLAN BERLINER FACT 200724;;;Carte bancaire;Shopping et services;Shopping et services - autre;-12.00;;20/07/2024;22/07/2024;0
+22/07/2024;TOTAL;CB TOTAL FACT 200724;;;Carte bancaire;Transports;Carburant;-75.45;;20/07/2024;22/07/2024;0
+22/07/2024;TERRASSE ST PIE;CB TERRASSE ST PIE FACT 200724;;;Carte bancaire;Alimentation;Restaurant;-15.00;;20/07/2024;22/07/2024;0
+22/07/2024;PH DE LA BOURSE;CB PH DE LA BOURSE FACT 190724;;;Carte bancaire;Sante;Pharmacie;-6.08;;19/07/2024;22/07/2024;0
+22/07/2024;ZETTLE MARINA;CB ZETTLE MARINA FACT 190724;;;Carte bancaire;Sante;Consultation medicale;-40.00;;19/07/2024;22/07/2024;0
+20/07/2024;SN BRUDIS;CB SN BRUDIS FACT 180724;;;Carte bancaire;Alimentation;Hyper/supermarche;-5.43;;18/07/2024;20/07/2024;0
+20/07/2024;Trade Republic;CB Trade Republic FACT 180724;;;Carte bancaire;Banque et assurances;Banque et assurance - autre;-151.05;;18/07/2024;20/07/2024;0
+19/07/2024;BOULANGERIE;CB BOULANGERIE FACT 170724;;;Carte bancaire;Alimentation;Alimentation - autre;-8.00;;17/07/2024;19/07/2024;0
+19/07/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 170724;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;17/07/2024;19/07/2024;0
+18/07/2024;YVI DESTOMBES;VIR INST YVI DESTOMBES;;Paylib CEnDyNjz3C                  DU 2024-07-18 A 11:43:00-VIREMENT VERS YVI DESTOMBES;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-27.86;;18/07/2024;18/07/2024;0
+18/07/2024;SN BRUDIS;CB SN BRUDIS FACT 160724;;;Carte bancaire;Alimentation;Hyper/supermarche;-5.18;;16/07/2024;18/07/2024;0
+18/07/2024;DECAT;CB DECAT FACT 160724;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-21.40;;16/07/2024;18/07/2024;0
+17/07/2024;SN BRUDIS;CB SN BRUDIS FACT 150724;;;Carte bancaire;Alimentation;Hyper/supermarche;-6.26;;15/07/2024;17/07/2024;0
+17/07/2024;Trade Republic;CB Trade Republic FACT 150724;;;Carte bancaire;Banque et assurances;Banque et assurance - autre;-201.40;;15/07/2024;17/07/2024;0
+17/07/2024;Trade Republic;CB Trade Republic FACT 150724;;;Carte bancaire;Banque et assurances;Banque et assurance - autre;-201.40;;15/07/2024;17/07/2024;0
+16/07/2024;ELVIN;VIR INST ELVIN;;Paylib CEn9N83kBe                  DU 2024-07-16 A 15:38:03-VIREMENT VERS ELVIN;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-32.32;;16/07/2024;16/07/2024;0
+16/07/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2419817K10212384;BUDGET ALIMENTATION JUILLET 2024-15072024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+300.00;16/07/2024;16/07/2024;0
+16/07/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2419817K10212039;LOYER BORDEAUX JUILLET 2024-15072024;Virement recu;Revenus et rentrees d'argent;Revenus locatifs;;+240.00;16/07/2024;16/07/2024;0
+16/07/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;16/07/2024;16/07/2024;0
+16/07/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;16/07/2024;16/07/2024;0
+16/07/2024;LE BORDEAUX;CB LE BORDEAUX FACT 120724;;;Carte bancaire;Loisirs et vacances;Bar;-6.80;;12/07/2024;16/07/2024;0
+15/07/2024;TOQUE CUIVREE;CB TOQUE CUIVREE FACT 120724;;;Carte bancaire;Alimentation;Alimentation - autre;-17.25;;12/07/2024;15/07/2024;0
+15/07/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 110724;;;Carte bancaire;Alimentation;Restauration rapide;-18.00;;11/07/2024;15/07/2024;x
+11/07/2024;CARREFOUR DRIVE;CB CARREFOUR.FR FACT 080724;;;Carte bancaire;Shopping et services;Shopping et services - autre;-94.86;;08/07/2024;11/07/2024;0
+10/07/2024;AVIVA;PRLV Abeille IARD et Sante;2419017G11241974;2419017G11241974-;Prelevement;Banque et assurances;Banque et assurance - autre;-9.62;;10/07/2024;10/07/2024;0
+10/07/2024;RELAIS FNAC;CB RELAIS FNAC FACT 080724;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-47.84;;08/07/2024;10/07/2024;0
+10/07/2024;AU VIEUX CAMPEU;CB AU VIEUX CAMPEU FACT 080724;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-14.20;;08/07/2024;10/07/2024;0
+10/07/2024;AU VIEUX CAMPEU;CB AU VIEUX CAMPEU FACT 080724;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-30.80;;08/07/2024;10/07/2024;0
+09/07/2024;PEREIRA ET FILS;CB PEREIRA ET FILS FACT 070724;;;Carte bancaire;Shopping et services;Shopping et services - autre;-6.00;;07/07/2024;09/07/2024;0
+09/07/2024;CARHARTT;CB CARHARTT FACT 060724;;;Carte bancaire;Shopping et services;Vetements et chaussures;-81.00;;06/07/2024;09/07/2024;0
+09/07/2024;GL BORDEAUX;CB GL BORDEAUX FACT 060724;;;Carte bancaire;Alimentation;Hyper/supermarche;-15.00;;06/07/2024;09/07/2024;0
+08/07/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2418717G11388057;2418717G11388057-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;08/07/2024;08/07/2024;0
+08/07/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2418717G11381080;2418717G11381080-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;08/07/2024;08/07/2024;0
+08/07/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2418717K10485315;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+86.00;08/07/2024;08/07/2024;0
+08/07/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2418717K10484707;PRET CANADA ETUDES-06052023;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+127.08;08/07/2024;08/07/2024;0
+08/07/2024;ASLAN BERLINER;CB ASLAN BERLINER FACT 060724;;;Carte bancaire;Shopping et services;Shopping et services - autre;-13.50;;06/07/2024;08/07/2024;0
+08/07/2024;WELDOM BX Brico;CB WELDOM BX Brico FACT 060724;;;Carte bancaire;Shopping et services;Shopping et services - autre;-15.47;;06/07/2024;08/07/2024;0
+08/07/2024;MAC DONALDS;CB MAC DONALDS FACT 050724;;;Carte bancaire;Alimentation;Restauration rapide;-19.70;;05/07/2024;08/07/2024;0
+08/07/2024;TENNIS CLUB;CB TENNIS CLUB FACT 050724;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-20.00;;05/07/2024;08/07/2024;0
+08/07/2024;Leboncoin;CB Leboncoin FACT 050724;;;Carte bancaire;Alimentation;Hyper/supermarche;-200.00;;05/07/2024;08/07/2024;0
+08/07/2024;ROAD HOUSE;CB ROAD HOUSE FACT 040724;;;Carte bancaire;Alimentation;Restaurant;-19.85;;04/07/2024;08/07/2024;0
+06/07/2024;LE BISTROT DES ANGES;CB BISTROTDESANGES FACT 040724;;;Carte bancaire;Alimentation;Restaurant;-8.00;;04/07/2024;06/07/2024;0
+06/07/2024;FORMULA ONE;CB FORMULA ONE FACT 040724;;;Carte bancaire;Alimentation;Restaurant;-27.00;;04/07/2024;06/07/2024;0
+05/07/2024;FREEBOX;PRLV Free Telecom;2418617G13889197;2418617G13889197-;Prelevement;Logement - maison;Internet et telephonie;-29.96;;05/07/2024;05/07/2024;0
+05/07/2024;UGC;PRLV UGC ILLIMITE;2418517G12085791;2418517G12085791-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;05/07/2024;05/07/2024;0
+05/07/2024;IAM;PRLV Century 21 Cabinet Rollin;2418617G10313885;2418617G10313885-;Prelevement;Logement - maison;Logement - autre;-337.50;;05/07/2024;05/07/2024;0
+05/07/2024;GC RE ILEK;PRLV GC RE ILEK;2418617G12172656;2418617G12172656-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/07/2024;05/07/2024;0
+04/07/2024;PRIXTEL;PRLV PRIXTEL;2418517G10251314;2418517G10251314-;Prelevement;Logement - maison;Internet et telephonie;-5.99;;04/07/2024;04/07/2024;0
+04/07/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2418517G10910674;2418517G10910674-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;04/07/2024;04/07/2024;0
+04/07/2024;TENNIS CLUB;CB TENNIS CLUB FACT 020724;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-13.00;;02/07/2024;04/07/2024;0
+04/07/2024;AU BISTRO;CB RESTORANT GOLF FACT 020724;;;Carte bancaire;Alimentation;Restaurant;-15.00;;02/07/2024;04/07/2024;0
+03/07/2024;MAGASIN U;CB MAGASIN U FACT 010724;;;Carte bancaire;Alimentation;Hyper/supermarche;-1.48;;01/07/2024;03/07/2024;0
+03/07/2024;LE SPECIALISTE;CB LE SPECIALISTE FACT 300624;;;Carte bancaire;Alimentation;Alimentation - autre;-4.10;;30/06/2024;03/07/2024;0
+02/07/2024;FREE MOBILE;VIR SEPA FREE MOBILE;2418417K10611150;REMBOURSEMENT FREEMOBILE-fmrbt-PRT-11453958322;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+11.34;02/07/2024;02/07/2024;0
+02/07/2024;RETRAIT D'ESPECES CB 2 PLACE DES CAP;CB 2 PLACE DES CAP;;;Retrait d'especes;A categoriser - sortie d'argent;Retrait d'especes - a categoriser;-20.00;;30/06/2024;02/07/2024;0
+02/07/2024;M PRIMEURS;CB M PRIMEURS FACT 300624;;;Carte bancaire;Alimentation;Hyper/supermarche;-2.90;;30/06/2024;02/07/2024;0
+02/07/2024;AAH BIO BONS LE;CB AAH BIO BONS LE FACT 300624;;;Carte bancaire;Alimentation;Alimentation - autre;-13.10;;30/06/2024;02/07/2024;0
+02/07/2024;MARTINEZ MORENO;CB MARTINEZ MORENO FACT 300624;;;Carte bancaire;Alimentation;Alimentation - autre;-6.00;;30/06/2024;02/07/2024;0
+02/07/2024;BOULANGERIE;CB BOULANGERIE FACT 300624;;;Carte bancaire;Alimentation;Alimentation - autre;-4.20;;30/06/2024;02/07/2024;0
+02/07/2024;PHARMACIE;CB PHIE PRINCIPALE FACT 290624;;;Carte bancaire;Sante;Pharmacie;-12.99;;29/06/2024;02/07/2024;0
+01/07/2024;NOUS ANTI GASPI;CB NOUS ANTI GASPI FACT 290624;;;Carte bancaire;Alimentation;Hyper/supermarche;-4.30;;29/06/2024;01/07/2024;0
+01/07/2024;CARREFOUR;CB CARREFOUR FACT 290624;;;Carte bancaire;Banque et assurances;Banque et assurance - autre;-3.95;;29/06/2024;01/07/2024;0
+01/07/2024;ASLAN BERLINER;CB ASLAN BERLINER FACT 280624;;;Carte bancaire;Shopping et services;Shopping et services - autre;-8.50;;28/06/2024;01/07/2024;0
+01/07/2024;MAX A TABLE;CB MAX A TABLE FACT 280624;;;Carte bancaire;Alimentation;Restaurant;-13.00;;28/06/2024;01/07/2024;0
+01/07/2024;SOARING BOUTIQU;CB SOARING BOUTIQU FACT 280624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-20.00;;28/06/2024;01/07/2024;0
+01/07/2024;BOULANGERIE GUI;CB BOULANGERIE GUI FACT 280624;;;Carte bancaire;Alimentation;Alimentation - autre;-10.00;;28/06/2024;01/07/2024;0
+29/06/2024;HOTEL ARAN LA A;CB HOTEL ARAN LA A FACT 270624;;;Carte bancaire;Loisirs et vacances;Hotel;-25.00;;27/06/2024;29/06/2024;0
+29/06/2024;PANADERIA MONTE;CB PANADERIA MONTE FACT 270624;;;Carte bancaire;Alimentation;Hyper/supermarche;-4.33;;27/06/2024;29/06/2024;0
+29/06/2024;VIELHITOS BAR;CB VIELHITOS BAR FACT 270624;;;Carte bancaire;Loisirs et vacances;Bar;-21.60;;27/06/2024;29/06/2024;0
+29/06/2024;BOULANGERIE GUI;CB BOULANGERIE GUI FACT 270624;;;Carte bancaire;Alimentation;Alimentation - autre;-8.50;;27/06/2024;29/06/2024;0
+28/06/2024;LLANOS DEL HOSP;CB LLANOS DEL HOSP FACT 260624;;;Carte bancaire;Loisirs et vacances;Hotel;-22.00;;26/06/2024;28/06/2024;0
+27/06/2024;EROSKI BENASQUE;CB EROSKI BENASQUE FACT 250624;;;Carte bancaire;Alimentation;Hyper/supermarche;-16.22;;25/06/2024;27/06/2024;0
+27/06/2024;OUTLET RIBAGORZ;CB OUTLET RIBAGORZ FACT 250624;;;Carte bancaire;Alimentation;Petit commercant;-60.90;;25/06/2024;27/06/2024;0
+26/06/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2417817K10054175;SALAIRE 06 2024-03-000772030006901 577967;Virement recu;Revenus et rentrees d'argent;Salaires;;+1246.17;26/06/2024;26/06/2024;0
+25/06/2024;SFR;PRLV SFR FIXE ADSL;2417217G10461193;2417217G10461193-;Prelevement;Logement - maison;Internet et telephonie;-39.00;;25/06/2024;25/06/2024;0
+25/06/2024;ALTITUDE;CB ALTITUDE 1385 FACT 220624;;;Carte bancaire;Alimentation;Restaurant;-26.50;;22/06/2024;25/06/2024;0
+24/06/2024;AU VIEUX CAMPEU;CB AU VIEUX CAMPEU FACT 220624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-53.00;;22/06/2024;24/06/2024;0
+24/06/2024;AU VIEUX CAMPEU;CB AU VIEUX CAMPEU FACT 220624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-140.00;;22/06/2024;24/06/2024;0
+24/06/2024;ALTITUDE;CB ALTITUDE 1385 FACT 220624;;;Carte bancaire;Alimentation;Restaurant;-6.50;;22/06/2024;24/06/2024;0
+24/06/2024;INTERMARCHE;CB INTERMARCHE FACT 220624;;;Carte bancaire;Alimentation;Hyper/supermarche;-114.86;;22/06/2024;24/06/2024;0
+24/06/2024;TENNIS CLUB;CB TENNIS CLUB FACT 210624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-13.00;;21/06/2024;24/06/2024;0
+24/06/2024;EC LA TAVERNE;CB EC LA TAVERNE FACT 210624;;;Carte bancaire;Alimentation;Restaurant;-4.40;;21/06/2024;24/06/2024;0
+24/06/2024;MITCH'S;CB MITCH'S FACT 210624;;;Carte bancaire;Alimentation;Restauration rapide;-11.90;;21/06/2024;24/06/2024;0
+24/06/2024;TIER FR RIDE;CB TIER FR RIDE FACT 210624;;;Carte bancaire;Transports;Trains, avions et ferrys;-5.00;;21/06/2024;24/06/2024;0
+24/06/2024;MC DONALD S SC;CB MC DONALD S SC FACT 200624;;;Carte bancaire;Alimentation;Restauration rapide;-11.00;;20/06/2024;24/06/2024;0
+24/06/2024;TENNIS CLUB;CB TENNIS CLUB FACT 200624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-20.00;;20/06/2024;24/06/2024;0
+24/06/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 200624;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;20/06/2024;24/06/2024;0
+24/06/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 200624;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;20/06/2024;24/06/2024;0
+22/06/2024;Trade Republic;CB Trade Republic FACT 200624;;;Carte bancaire;Banque et assurances;Banque et assurance - autre;-97.00;;20/06/2024;22/06/2024;0
+21/06/2024;MATHIEU MORER;MATHIEU MORER;2417317BP0004723;VIREMENT SUPPLEMENTAIRE POUR QUENTIN ET MOI-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-80.00;;21/06/2024;21/06/2024;0
+20/06/2024;TOQUE CUIVREE;CB TOQUE CUIVREE FACT 180624;;;Carte bancaire;Alimentation;Alimentation - autre;-15.00;;18/06/2024;20/06/2024;0
+20/06/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 180624;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;18/06/2024;20/06/2024;0
+20/06/2024;DECATHLON;CB DECATHLON 0219 FACT 180624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-108.00;;18/06/2024;20/06/2024;0
+20/06/2024;LYOPHILISE;CB LYOPHILISE FACT 180624;;;Carte bancaire;Alimentation;Hyper/supermarche;-108.56;;18/06/2024;20/06/2024;0
+19/06/2024;EDOUARD GAIGNEROT;EDOUARD GAIGNEROT;2417117BP0020964;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-96.12;;19/06/2024;19/06/2024;0
+19/06/2024;YVI DESTOMBES;VIR INST YVI DESTOMBES;;Paylib CEnYBynpNU                  DU 2024-06-19 A 11:30:22-VIREMENT VERS YVI DESTOMBES;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-62.96;;19/06/2024;19/06/2024;0
+19/06/2024;Edouard GAIGNEROT;VIR INST Edouard GAIGNEROT;2417117I40020653;Virement de Edouard GAIGNEROT-;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+7.50;19/06/2024;19/06/2024;0
+19/06/2024;TENNIS CLUB;CB TENNIS CLUB FACT 170624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-13.00;;17/06/2024;19/06/2024;0
+18/06/2024;TradeInn;CB TradeInn FACT 160624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-196.98;;16/06/2024;18/06/2024;0
+18/06/2024;PEAGE AUTOROUTE;CB AUTOROUTE DU SU FACT 140624;;;Carte bancaire;Transports;Peage et Stationnement;-6.10;;14/06/2024;18/06/2024;0
+14/06/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;14/06/2024;14/06/2024;0
+14/06/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;14/06/2024;14/06/2024;0
+14/06/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 120624;;;Carte bancaire;Transports;Transports en commun;-1.80;;12/06/2024;14/06/2024;0
+13/06/2024;GILDAS;VIR INST GILDAS;;Paylib CEn9hny27W                  DU 2024-06-13 A 08:48:25-VIREMENT VERS GILDAS;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-18.50;;13/06/2024;13/06/2024;0
+13/06/2024;TENNIS CLUB;CB TENNIS CLUB FACT 110624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-26.00;;11/06/2024;13/06/2024;0
+13/06/2024;DICE.FM;CB DICE.FM FACT 110624;;;Carte bancaire;Loisirs et vacances;Expo, musee, cinema;-7.00;;11/06/2024;13/06/2024;0
+12/06/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 100624;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;10/06/2024;12/06/2024;0
+12/06/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 100624;;;Carte bancaire;Alimentation;Petit commercant;-29.63;;10/06/2024;12/06/2024;0
+12/06/2024;CARREFOUR;CB CARREFOUR BEGLE FACT 100624;;;Carte bancaire;Alimentation;Hyper/supermarche;-87.06;;10/06/2024;12/06/2024;0
+12/06/2024;TIER FR RIDE;CB TIER FR RIDE FACT 100624;;;Carte bancaire;Transports;Trains, avions et ferrys;-3.75;;10/06/2024;12/06/2024;0
+11/06/2024;GUINGUETTE A JO;CB GUINGUETTE A JO FACT 080624;;;Carte bancaire;Alimentation;Restaurant;-36.13;;08/06/2024;11/06/2024;0
+10/06/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2416217K10307392;BUDGET ALIMENTATION JUIN 2024-10062024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+300.00;10/06/2024;10/06/2024;0
+10/06/2024;AVIVA;PRLV Abeille IARD et Sante;2415817G11101047;2415817G11101047-;Prelevement;Banque et assurances;Banque et assurance - autre;-9.58;;10/06/2024;10/06/2024;0
+10/06/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2415917K10433946;PRET CANADA ETUDES-06052023;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+127.08;10/06/2024;10/06/2024;0
+10/06/2024;BlaBlaCar;CB BlaBlaCar FACT 090624;;;Carte bancaire;Transports;Trains, avions et ferrys;-33.39;;09/06/2024;10/06/2024;0
+10/06/2024;BDE JUNIA BORDE;CB BDE JUNIA BORDE FACT 070624;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.50;;07/06/2024;10/06/2024;0
+10/06/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 060624;;;Carte bancaire;Transports;Transports en commun;-1.80;;06/06/2024;10/06/2024;0
+08/06/2024;FRAIS BANCAIRES;FRAIS 1 VIR INST;;;Frais bancaires;Banque et assurances;Frais bancaires;-1.05;;08/06/2024;08/06/2024;0
+08/06/2024;TIER FR RIDE;CB TIER FR RIDE FACT 070624;;;Carte bancaire;Transports;Trains, avions et ferrys;-6.00;;07/06/2024;08/06/2024;0
+08/06/2024;REGENT ST REMI;CB REGENT ST REMI FACT 060624;;;Carte bancaire;Alimentation;Restaurant;-19.90;;06/06/2024;08/06/2024;0
+08/06/2024;BlaBlaCar;CB BlaBlaCar FACT 060624;;;Carte bancaire;Transports;Trains, avions et ferrys;-29.89;;06/06/2024;08/06/2024;0
+07/06/2024;MATHIEU MORER;MATHIEU MORER;;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-226.00;;07/06/2024;07/06/2024;0
+07/06/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2415817G10630583;2415817G10630583-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;07/06/2024;07/06/2024;0
+07/06/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2415817G10601523;2415817G10601523-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;07/06/2024;07/06/2024;0
+07/06/2024;WILLIS TOWERS WATSON F;VIR SEPA WILLIS TOWERS WATSON F;2415817K11728131;0000000128403475;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+28.29;07/06/2024;07/06/2024;0
+07/06/2024;Sunday Backyard;CB Sunday Backyard FACT 050624;;;Carte bancaire;Alimentation;Restaurant;-16.50;;05/06/2024;07/06/2024;0
+07/06/2024;Sunday Backyard;CB Sunday Backyard FACT 050624;;;Carte bancaire;Alimentation;Restaurant;-7.90;;05/06/2024;07/06/2024;0
+06/06/2024;FREEBOX;PRLV Free Telecom;2415717G11436832;2415717G11436832-;Prelevement;Logement - maison;Internet et telephonie;-39.99;;06/06/2024;06/06/2024;0
+06/06/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2415717K10540790;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+86.00;06/06/2024;06/06/2024;0
+06/06/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2415717K10540102;REMBOURSEMENT PRET ETUDE UCO LICENCE-07122023;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+111.00;06/06/2024;06/06/2024;0
+06/06/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 030624;;;Carte bancaire;Alimentation;Restauration rapide;-9.00;;03/06/2024;06/06/2024;0
+05/06/2024;GC RE ILEK;PRLV GC RE ILEK;2415617G11165097;2415617G11165097-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/06/2024;05/06/2024;0
+05/06/2024;STUDIO FIT 2;PRLV AQUAFIT BORDEAUX;2415617G12224122;2415617G12224122-;Prelevement;Loisirs et vacances;Sport, Gym et Equipement;-33.90;;05/06/2024;05/06/2024;0
+05/06/2024;UGC;PRLV UGC ILLIMITE;2415517G11550338;2415517G11550338-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;05/06/2024;05/06/2024;0
+05/06/2024;IAM;PRLV Century 21 Cabinet Rollin;2415617G10321336;2415617G10321336-;Prelevement;Logement - maison;Logement - autre;-337.50;;05/06/2024;05/06/2024;0
+05/06/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2415617K11326663;2222909ACHEVALIER   052024ME-46671766V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+216.66;05/06/2024;05/06/2024;0
+05/06/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 030624;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.80;;03/06/2024;05/06/2024;0
+04/06/2024;GILDAS;VIR INST GILDAS;;Paylib CEnu8J5lNA                  DU 2024-06-04 A 20:50:45-VIREMENT VERS GILDAS;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-6.00;;04/06/2024;04/06/2024;0
+04/06/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2415317G10368917;2415317G10368917-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;04/06/2024;04/06/2024;0
+04/06/2024;TENNIS CLUB;CB TENNIS CLUB FACT 020624;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-8.00;;02/06/2024;04/06/2024;0
+04/06/2024;BRICO FLOKEV;CB BRICO FLOKEV FACT 010624;;;Carte bancaire;Alimentation;Hyper/supermarche;-28.60;;01/06/2024;04/06/2024;0
+03/06/2024;FRAIS BANCAIRES;FRAIS 1 VIR INST;;;Frais bancaires;Banque et assurances;Frais bancaires;-1.05;;03/06/2024;03/06/2024;0
+03/06/2024;FREE MOBILE;PRLV FREE MOBILE;2415217G10149293;2415217G10149293-;Prelevement;Logement - maison;Internet et telephonie;-15.99;;03/06/2024;03/06/2024;0
+01/06/2024;MATHIEU MORER;MATHIEU MORER;;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-226.00;;01/06/2024;01/06/2024;0
+31/05/2024;LA POSTE 335930;CB LA POSTE 335930 FACT 290524;;;Carte bancaire;Shopping et services;Poste et colis;-7.94;;29/05/2024;31/05/2024;0
+30/05/2024;PRIXTEL;CB PRIXTEL FACT 280524;;;Carte bancaire;Logement - maison;Internet et telephonie;-10.00;;28/05/2024;30/05/2024;0
+29/05/2024;LAURA BEDUNEAU;VIR INST LAURA BEDUNEAU;;Paylib CEnZNhVWjE                  DU 2024-05-29 A 19:17:32-VIREMENT VERS LAURA BEDUNEAU;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-68.00;;29/05/2024;29/05/2024;0
+29/05/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2415017K10052591;SALAIRE 05 2024-03-000772030005701 569772;Virement recu;Revenus et rentrees d'argent;Salaires;;+1182.84;29/05/2024;29/05/2024;0
+29/05/2024;WILLIS TOWERS WATSON F;VIR SEPA WILLIS TOWERS WATSON F;2414917K11180217;0000000128130157;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+7.95;29/05/2024;29/05/2024;0
+29/05/2024;K0211;CB K0211 FACT 270524;;;Carte bancaire;Alimentation;Restauration rapide;-12.00;;27/05/2024;29/05/2024;0
+29/05/2024;BIOCOOP;CB BIOCOOP FACT 270524;;;Carte bancaire;Alimentation;Hyper/supermarche;-23.99;;27/05/2024;29/05/2024;0
+29/05/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 270524;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;27/05/2024;29/05/2024;0
+29/05/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 270524;;;Carte bancaire;Alimentation;Restauration rapide;-25.00;;27/05/2024;29/05/2024;0
+29/05/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 270524;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.80;;27/05/2024;29/05/2024;0
+29/05/2024;CARREFOUR DRIVE;CB CARREFOUR.FR FACT 260524;;;Carte bancaire;Shopping et services;Shopping et services - autre;-89.64;;26/05/2024;29/05/2024;0
+27/05/2024;M FEDEVIEILLE GILDA;VIR INST M FEDEVIEILLE GILDA;2414817I40031482;Paylib BPQlWRvjOz wokami-Virement vers Edouard Chevalier;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+8.00;27/05/2024;27/05/2024;0
+27/05/2024;FANNY;VIR INST FANNY;;Paylib CEnyEVjdjQ                  DU 2024-05-26 A 17:04:25-VIREMENT VERS FANNY;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-8.70;;26/05/2024;26/05/2024;0
+27/05/2024;ESSO;CB ESSO BEGLES FACT 240524;;;Carte bancaire;Transports;Carburant;-64.70;;24/05/2024;27/05/2024;0
+25/05/2024;HOUSE BURGER;CB HOUSE BURGER FACT 230524;;;Carte bancaire;Alimentation;Restauration rapide;-10.00;;23/05/2024;25/05/2024;0
+25/05/2024;L'APOLLO;CB L'APOLLO FACT 230524;;;Carte bancaire;Alimentation;Restaurant;-14.30;;23/05/2024;25/05/2024;0
+25/05/2024;SELARL CAI;CB SELARL CAI FACT 220524;;;Carte bancaire;Sante;Consultation medicale;-28.29;;22/05/2024;25/05/2024;0
+24/05/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 220524;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.80;;22/05/2024;24/05/2024;0
+23/05/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 210524;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;21/05/2024;23/05/2024;0
+22/05/2024;DEPOT DE 3 CHEQUE S;REMISE CHEQUES N° 2104249;2104249;REMIS LE 22/05/2024  BRISSAC LOI-;Depot de cheque;A categoriser - rentree d'argent;Remise de cheque - a categoriser;;+226.00;22/05/2024;23/05/2024;0
+22/05/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2414217K10394784;RBT LOGEMENT BORDEAUX MAI 2026-21052024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+240.00;22/05/2024;22/05/2024;0
+21/05/2024;GILDAS;VIR INST GILDAS;;Paylib CEnTfxjQnp                  DU 2024-05-21 A 13:34:01-VIREMENT VERS GILDAS;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-20.00;;21/05/2024;21/05/2024;0
+21/05/2024;BURGERS49100;CB BURGERS49100 FACT 170524;;;Carte bancaire;Alimentation;Restauration rapide;-7.00;;17/05/2024;21/05/2024;0
+20/05/2024;PUB LA LOGE;CB PUB LA LOGE FACT 170524;;;Carte bancaire;Loisirs et vacances;Bar;-3.50;;17/05/2024;20/05/2024;0
+20/05/2024;TIER FR RIDE;CB TIER FR RIDE FACT 170524;;;Carte bancaire;Transports;Trains, avions et ferrys;-6.00;;17/05/2024;20/05/2024;0
+18/05/2024;L IMPERTINENCE;CB L IMPERTINENCE FACT 160524;;;Carte bancaire;Shopping et services;Coiffeurs et soins du corps;-30.00;;16/05/2024;18/05/2024;0
+18/05/2024;L IMPERTINENCE;CB L IMPERTINENCE FACT 160524;;;Carte bancaire;Shopping et services;Coiffeurs et soins du corps;-27.00;;16/05/2024;18/05/2024;0
+18/05/2024;PEAGE AUTOROUTE;CB ASF BEAULIEU/LA FACT 160524;;;Carte bancaire;Transports;Peage et Stationnement;-5.90;;16/05/2024;18/05/2024;0
+18/05/2024;PEAGE AUTOROUTE;CB ASF CHOLET SUD FACT 160524;;;Carte bancaire;Transports;Peage et Stationnement;-20.40;;16/05/2024;18/05/2024;0
+18/05/2024;PEAGE AUTOROUTE;CB ASF SAINTES FACT 160524;;;Carte bancaire;Transports;Peage et Stationnement;-11.80;;16/05/2024;18/05/2024;0
+18/05/2024;SAS HEXAGONE;CB SAS HEXAGONE FACT 160524;;;Carte bancaire;Alimentation;Restauration rapide;-15.90;;16/05/2024;18/05/2024;0
+17/05/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2413717K10352970;Chevalier Edouard/ALSYMBJ-23190076-6428692;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;17/05/2024;17/05/2024;0
+17/05/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2413717K10352954;Chevalier Edouard/ALSYMBJ-23190076-6428693;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;17/05/2024;17/05/2024;0
+17/05/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2413717K10352920;Chevalier Edouard/ALSYMBJ-23190076-6428694;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;17/05/2024;17/05/2024;0
+17/05/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2413717K10352909;Chevalier Edouard/ALSYMBJ-23190076-6428691;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;17/05/2024;17/05/2024;0
+17/05/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2413717K10352904;Chevalier Edouard/ALSYMBJ-23190076-6428690;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;17/05/2024;17/05/2024;0
+17/05/2024;ACTION LOGEMENT SERVIC;VIR SEPA ACTION LOGEMENT SERVIC;2413717K10352900;Chevalier Edouard/ALSYMBJ-23190076-6428689;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+100.00;17/05/2024;17/05/2024;0
+17/05/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 150524;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;15/05/2024;17/05/2024;0
+17/05/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 150524;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.40;;15/05/2024;17/05/2024;0
+17/05/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 150524;;;Carte bancaire;Alimentation;Petit commercant;-33.97;;15/05/2024;17/05/2024;0
+17/05/2024;BlaBlaCar;CB BlaBlaCar FACT 150524;;;Carte bancaire;Transports;Trains, avions et ferrys;-33.69;;15/05/2024;17/05/2024;0
+16/05/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;16/05/2024;16/05/2024;0
+16/05/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;16/05/2024;16/05/2024;0
+15/05/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 130524;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;13/05/2024;15/05/2024;0
+14/05/2024;340190SC RELAY;CB 340190SC RELAY FACT 120524;;;Carte bancaire;Shopping et services;Tabac-Presse;-5.16;;12/05/2024;14/05/2024;0
+13/05/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2413417K10270424;BUDGET ALIMENTATION MAI 2024-13052024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+300.00;13/05/2024;13/05/2024;0
+13/05/2024;eirl terrassier;CB eirl terrassier FACT 100524;;;Carte bancaire;Alimentation;Restaurant;-11.00;;10/05/2024;13/05/2024;0
+10/05/2024;AVIVA;PRLV Abeille IARD et Sante;2412817G10180218;2412817G10180218-;Prelevement;Banque et assurances;Banque et assurance - autre;-9.58;;10/05/2024;10/05/2024;0
+10/05/2024;SOSAM;CB SOSAM FACT 080524;;;Carte bancaire;Logement - maison;Ameublement et appareil;-9.50;;08/05/2024;10/05/2024;0
+09/05/2024;CHULLANKA;CB CHULLANKA FACT 070524;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-22.08;;07/05/2024;09/05/2024;0
+09/05/2024;CARREFOUR;CB CARREFOUR BEGLE FACT 070524;;;Carte bancaire;Alimentation;Hyper/supermarche;-54.41;;07/05/2024;09/05/2024;0
+08/05/2024;STUDIO FIT 2;PRLV AQUAFIT BORDEAUX;2412817G10717273;2412817G10717273-;Prelevement;Loisirs et vacances;Sport, Gym et Equipement;-33.90;;08/05/2024;08/05/2024;0
+08/05/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2412817K10464866;PRET CANADA ETUDES-06052023;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+127.08;08/05/2024;08/05/2024;0
+07/05/2024;FREEBOX;PRLV Free Telecom;2412717G11670685;2412717G11670685-;Prelevement;Logement - maison;Internet et telephonie;-39.99;;07/05/2024;07/05/2024;0
+07/05/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2412517G10424647;2412517G10424647-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;07/05/2024;07/05/2024;0
+07/05/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2412517G10421355;2412517G10421355-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;07/05/2024;07/05/2024;0
+07/05/2024;AU VIEUX CAMPEU;CB AU VIEUX CAMPEU FACT 050524;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-54.50;;05/05/2024;07/05/2024;0
+07/05/2024;AU VIEUX CAMPEU;CB AU VIEUX CAMPEU FACT 050524;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-151.70;;05/05/2024;07/05/2024;0
+07/05/2024;OSTERIA PIZZERI;CB OSTERIA PIZZERI FACT 050524;;;Carte bancaire;Alimentation;Restaurant;-15.50;;05/05/2024;07/05/2024;0
+07/05/2024;TERRES INCONNUE;CB TERRES INCONNUE FACT 050524;;;Carte bancaire;Alimentation;Restaurant;-18.60;;05/05/2024;07/05/2024;0
+07/05/2024;TERRES INCONNUE;CB TERRES INCONNUE FACT 050524;;;Carte bancaire;Alimentation;Restaurant;-3.90;;05/05/2024;07/05/2024;0
+07/05/2024;UGC;CB UGC BORDEAUX FACT 040524;;;Carte bancaire;Loisirs et vacances;Expo, musee, cinema;-11.60;;04/05/2024;07/05/2024;0
+07/05/2024;JARDILAND;CB JARDILAND FACT 040524;;;Carte bancaire;Shopping et services;Shopping et services - autre;-17.99;;04/05/2024;07/05/2024;0
+06/05/2024;IAM;PRLV Century 21 Cabinet Rollin;2412417G10229411;2412417G10229411-;Prelevement;Logement - maison;Logement - autre;-337.50;;06/05/2024;06/05/2024;0
+06/05/2024;UGC;PRLV UGC ILLIMITE;2412317G12606612;2412317G12606612-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;06/05/2024;06/05/2024;0
+06/05/2024;GC RE ILEK;PRLV GC RE ILEK;2412417G11243791;2412417G11243791-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;06/05/2024;06/05/2024;0
+06/05/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2412417G13536914;2412417G13536914-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;06/05/2024;06/05/2024;0
+06/05/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2412417K11356286;2222909ACHEVALIER   042024ME-46336671V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+244.58;06/05/2024;06/05/2024;0
+06/05/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2412417K11000989;REMBOURSEMENT PRET ETUDE UCO LICENCE-07122023;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+111.00;06/05/2024;06/05/2024;0
+06/05/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2412417K10999621;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+86.00;06/05/2024;06/05/2024;0
+06/05/2024;CHULLANKA;CB CHULLANKA FACT 040524;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-44.00;;04/05/2024;06/05/2024;0
+03/05/2024;FREE MOBILE;PRLV FREE MOBILE;2412317G12618515;2412317G12618515-;Prelevement;Logement - maison;Internet et telephonie;-15.99;;03/05/2024;03/05/2024;0
+02/05/2024;ASLAN BERLINER;CB ASLAN BERLINER FACT 300424;;;Carte bancaire;Shopping et services;Shopping et services - autre;-11.00;;30/04/2024;02/05/2024;0
+02/05/2024;LA CUEVA;CB LA CUEVA FACT 300424;;;Carte bancaire;Loisirs et vacances;Bar;-21.00;;30/04/2024;02/05/2024;0
+02/05/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 300424;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;30/04/2024;02/05/2024;0
+02/05/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 290424;;;Carte bancaire;Alimentation;Restauration rapide;-4.50;;29/04/2024;02/05/2024;0
+02/05/2024;ORIGINE BK;CB ORIGINE BK FACT 280424;;;Carte bancaire;Alimentation;Restauration rapide;-11.00;;28/04/2024;02/05/2024;0
+02/05/2024;PISCINE OLYMPIQ;CB PISCINE OLYMPIQ FACT 280424;;;Carte bancaire;Juridique et administratif;Juridique et administratif - autre;-4.00;;28/04/2024;02/05/2024;0
+02/05/2024;OTTAWA;CB OTTAWA FACT 280424;;;Carte bancaire;Shopping et services;Shopping et services - autre;-10.50;;28/04/2024;02/05/2024;0
+30/04/2024;TENNIS CLUB;CB TENNIS CLUB FACT 280424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-9.00;;28/04/2024;30/04/2024;0
+30/04/2024;LES PETITS PAINS DE LOUISE;CB LES PETITS PAIN FACT 280424;;;Carte bancaire;Alimentation;Alimentation - autre;-7.94;;28/04/2024;30/04/2024;0
+29/04/2024;BORDEAUX EPICUR;CB BORDEAUX EPICUR FACT 270424;;;Carte bancaire;Logement - maison;Ameublement et appareil;-228.62;;27/04/2024;29/04/2024;0
+29/04/2024;COCK AND BULL;CB COCK AND BULL FACT 260424;;;Carte bancaire;Loisirs et vacances;Bar;-16.00;;26/04/2024;29/04/2024;0
+27/04/2024;OSTERIA PIZZERI;CB OSTERIA PIZZERI FACT 250424;;;Carte bancaire;Alimentation;Restaurant;-26.20;;25/04/2024;27/04/2024;0
+27/04/2024;SARL QUATRE;CB LA VIE MODERNE FACT 250424;;;Carte bancaire;Alimentation;Restaurant;-18.00;;25/04/2024;27/04/2024;0
+26/04/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2411717K10053034;SALAIRE 04 2024-03-000772030004701 561563;Virement recu;Revenus et rentrees d'argent;Salaires;;+1218.04;26/04/2024;26/04/2024;0
+24/04/2024;NOUS ANTI GASPI;CB NOUS ANTI GASPI FACT 220424;;;Carte bancaire;Alimentation;Hyper/supermarche;-8.28;;22/04/2024;24/04/2024;0
+24/04/2024;GLLM BAHUTIERS;CB GLLM BAHUTIERS FACT 220424;;;Carte bancaire;Alimentation;Restauration rapide;-6.80;;22/04/2024;24/04/2024;0
+24/04/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 220424;;;Carte bancaire;Alimentation;Restauration rapide;-7.95;;22/04/2024;24/04/2024;0
+24/04/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 220424;;;Carte bancaire;Alimentation;Petit commercant;-36.50;;22/04/2024;24/04/2024;0
+23/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2411417K10011023;VIREMENT PARENTS 3-22042024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+5000.00;23/04/2024;23/04/2024;0
+23/04/2024;LIDL;CB LIDL FACT 220424;;;Carte bancaire;Alimentation;Hyper/supermarche;-58.46;;22/04/2024;23/04/2024;0
+20/04/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 180424;;;Carte bancaire;Alimentation;Restauration rapide;-5.95;;18/04/2024;20/04/2024;0
+19/04/2024;E. LECLERC;CB E. LECLERC FACT 170424;;;Carte bancaire;Alimentation;Hyper/supermarche;-3.36;;17/04/2024;19/04/2024;0
+18/04/2024;OUVERTURE QUADRETO;OUVERTURE QUADRETO;;;Virement;Transaction exclue;Virement interne;-3234.72;;18/04/2024;18/04/2024;0
+18/04/2024;OUVERTURE CAT;OUVERTURE CAT;;;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-2765.28;;18/04/2024;18/04/2024;0
+18/04/2024;RET. VIREMENT INTERNE;RET. VIREMENT INTERNE;;;Virement recu;Transaction exclue;Virement interne;;+1500.00;18/04/2024;18/04/2024;0
+18/04/2024;TENNIS CLUB;CB TENNIS CLUB FACT 160424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-13.00;;16/04/2024;18/04/2024;0
+18/04/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 160424;;;Carte bancaire;Alimentation;Restauration rapide;-5.95;;16/04/2024;18/04/2024;0
+18/04/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 160424;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;16/04/2024;18/04/2024;0
+17/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2410817K10204590;JOYEUX ANNIVERSAIRE EDOUARD 2024-03042024;Virement recu;Revenus et rentrees d'argent;Dons et cadeaux recus;;+150.00;17/04/2024;17/04/2024;0
+17/04/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;17/04/2024;17/04/2024;0
+17/04/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;17/04/2024;17/04/2024;0
+17/04/2024;Leboncoin;CB Leboncoin FACT 120424;;;Carte bancaire;Alimentation;Hyper/supermarche;-22.99;;12/04/2024;17/04/2024;0
+16/04/2024;PIZZA CAPRI;CB PIZZA CAPRI FACT 140424;;;Carte bancaire;Alimentation;Restauration rapide;-3.80;;14/04/2024;16/04/2024;0
+16/04/2024;DUBOIS ALBERT;CB DUBOIS ALBERT FACT 140424;;;Carte bancaire;Alimentation;Hyper/supermarche;-8.57;;14/04/2024;16/04/2024;0
+16/04/2024;BONENDROI;CB BONENDROI FACT 140424;;;Carte bancaire;Logement - maison;Ameublement et appareil;-30.00;;14/04/2024;16/04/2024;0
+16/04/2024;TIER FR RIDE;CB TIER FR RIDE FACT 140424;;;Carte bancaire;Transports;Trains, avions et ferrys;-4.00;;14/04/2024;16/04/2024;0
+16/04/2024;SUMUP BOUSQUE;CB SUMUP BOUSQUE FACT 130424;;;Carte bancaire;Shopping et services;Shopping et services - autre;-20.00;;13/04/2024;16/04/2024;0
+16/04/2024;LA BOCA;CB LA BOCA FACT 130424;;;Carte bancaire;Logement - maison;Ameublement et appareil;-30.00;;13/04/2024;16/04/2024;0
+16/04/2024;LA BOCA;CB LA BOCA FACT 130424;;;Carte bancaire;Logement - maison;Ameublement et appareil;-12.00;;13/04/2024;16/04/2024;0
+16/04/2024;TIER FR RIDE;CB TIER FR RIDE FACT 130424;;;Carte bancaire;Transports;Trains, avions et ferrys;-6.00;;13/04/2024;16/04/2024;0
+16/04/2024;SASP UNION BORD;CB SASP UNION BORD FACT 130424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-26.00;;13/04/2024;16/04/2024;0
+16/04/2024;TIER FR RIDE;CB TIER FR RIDE FACT 130424;;;Carte bancaire;Transports;Trains, avions et ferrys;-4.25;;13/04/2024;16/04/2024;0
+15/04/2024;TENNIS CLUB;CB TENNIS CLUB FACT 120424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-8.00;;12/04/2024;15/04/2024;0
+15/04/2024;DECAT;CB DECAT FACT 120424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-450.00;;12/04/2024;15/04/2024;0
+11/04/2024;MAXICOFFEE GC;CB MAXICOFFEE GC FACT 090424;;;Carte bancaire;Shopping et services;Shopping et services - autre;-2.50;;09/04/2024;11/04/2024;0
+10/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2410117K10291875;REMBOURSEMENT LOGEMENT BORDEAUX-09042024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+240.00;10/04/2024;10/04/2024;0
+10/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2410117K10290254;BUDGET ALIMENTATION AVRIL 2024-09042024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+300.00;10/04/2024;10/04/2024;0
+10/04/2024;STUDIO FIT 2;PRLV AQUAFIT BORDEAUX;2410017G11217802;2410017G11217802-;Prelevement;Loisirs et vacances;Sport, Gym et Equipement;-33.90;;10/04/2024;10/04/2024;0
+10/04/2024;AVIVA;PRLV Abeille IARD et Sante;2409917G10824195;2409917G10824195-;Prelevement;Banque et assurances;Banque et assurance - autre;-9.58;;10/04/2024;10/04/2024;0
+09/04/2024;UNION BORDEAUX BEGLES;CB UBB BILLETERIE FACT 080424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-28.00;;08/04/2024;09/04/2024;0
+09/04/2024;BRICO DEPOT;CB BRICO DEPOT FACT 070424;;;Carte bancaire;Logement - maison;Travaux - Entretien;-2.80;;07/04/2024;09/04/2024;0
+09/04/2024;BRICO DEPOT;CB BRICO DEPOT FACT 070424;;;Carte bancaire;Logement - maison;Travaux - Entretien;-2.90;;07/04/2024;09/04/2024;0
+09/04/2024;RUNNING BORDEAUX;CB RUNNING BORDEAU FACT 060424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-265.00;;06/04/2024;09/04/2024;0
+09/04/2024;BIO BURGER;CB BIO BURGER FACT 050424;;;Carte bancaire;Alimentation;Restauration rapide;-14.90;;05/04/2024;09/04/2024;0
+09/04/2024;TENNIS CLUB;CB TENNIS CLUB FACT 050424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-32.00;;05/04/2024;09/04/2024;0
+09/04/2024;ELECLERC;CB E.LECLERC WEB FACT 050424;;;Carte bancaire;Alimentation;Hyper/supermarche;-64.34;;05/04/2024;09/04/2024;0
+09/04/2024;LILI & LEON;CB LILI & LEON FACT 050424;;;Carte bancaire;Logement - maison;Ameublement et appareil;-25.34;;05/04/2024;09/04/2024;0
+09/04/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 050424;;;Carte bancaire;Alimentation;Petit commercant;-3.93;;05/04/2024;09/04/2024;0
+08/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2409917K11395917;VIRMENTS PARENTS 2-08042024;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+5000.00;08/04/2024;08/04/2024;0
+08/04/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2409617G11106127;2409617G11106127-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;08/04/2024;08/04/2024;0
+08/04/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2409617G11104690;2409617G11104690-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;08/04/2024;08/04/2024;0
+08/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2409617K10608838;PRET CANADA ETUDES-06052023;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+127.08;08/04/2024;08/04/2024;0
+08/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2409617K10608322;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+86.00;08/04/2024;08/04/2024;0
+08/04/2024;CHEVALIER JEAN-MARC/SO;VIR SEPA CHEVALIER JEAN-MARC/SO;2409617K10608302;REMBOURSEMENT PRET ETUDE UCO LICENCE-07122023;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+111.00;08/04/2024;08/04/2024;0
+08/04/2024;LYDIA SOLUTIONS;CB LYDIA APP FACT 060424;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-15.00;;06/04/2024;08/04/2024;0
+08/04/2024;AMELIE;CB AMELIE FACT 060424;;;Carte bancaire;Alimentation;Restaurant;-19.67;;06/04/2024;08/04/2024;0
+06/04/2024;LW-SNCF CONNECT;CB LW-SNCF CONNECT FACT 050424;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-31.70;;05/04/2024;06/04/2024;0
+06/04/2024;PROTIMING;CB PROTIMING FACT 050424;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-15.20;;05/04/2024;06/04/2024;0
+06/04/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 030424;;;Carte bancaire;Alimentation;Restauration rapide;-9.00;;03/04/2024;06/04/2024;0
+06/04/2024;ANGLE ALPHA;CB ANGLE ALPHA FACT 030424;;;Carte bancaire;Alimentation;Restauration rapide;-37.00;;03/04/2024;06/04/2024;0
+05/04/2024;UGC;PRLV UGC ILLIMITE;2409417G12215322;2409417G12215322-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;05/04/2024;05/04/2024;0
+05/04/2024;GC RE ILEK;PRLV GC RE ILEK;2409517G12609603;2409517G12609603-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/04/2024;05/04/2024;0
+05/04/2024;FREEBOX;PRLV Free Telecom;2409517G14533676;2409517G14533676-;Prelevement;Logement - maison;Internet et telephonie;-39.99;;05/04/2024;05/04/2024;0
+05/04/2024;IAM;PRLV Century 21 Cabinet Rollin;2409517G10453413;2409517G10453413-;Prelevement;Logement - maison;Logement - autre;-337.50;;05/04/2024;05/04/2024;0
+05/04/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2409517K11169179;2222909ACHEVALIER   032024ME-46005283V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+244.58;05/04/2024;05/04/2024;0
+04/04/2024;FREE MOBILE;PRLV FREE MOBILE;2409417G11858167;2409417G11858167-;Prelevement;Logement - maison;Internet et telephonie;-15.99;;04/04/2024;04/04/2024;0
+04/04/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2409417G10754149;2409417G10754149-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;04/04/2024;04/04/2024;0
+04/04/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 020424;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;02/04/2024;04/04/2024;0
+03/04/2024;MAESTRO;CB MAESTRO FACT 310324;;;Carte bancaire;Alimentation;Restauration rapide;-6.30;;31/03/2024;03/04/2024;0
+03/04/2024;LA BOCA;CB LA BOCA FACT 290324;;;Carte bancaire;Logement - maison;Ameublement et appareil;-14.90;;29/03/2024;03/04/2024;0
+29/03/2024;VIREMENT VERS LIVRET A;VIREMENT VERS LIVRET A;2408917IN0156658;;Virement;Transaction exclue;Virement interne;-8000.00;;29/03/2024;29/03/2024;0
+29/03/2024;BlaBlaCar;CB BlaBlaCar FACT 270324;;;Carte bancaire;Transports;Trains, avions et ferrys;-37.49;;27/03/2024;29/03/2024;0
+29/03/2024;BlaBlaCar;CB BlaBlaCar FACT 260324;;;Carte bancaire;Transports;Trains, avions et ferrys;-38.99;;26/03/2024;29/03/2024;0
+27/03/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2408717K10056456;SALAIRE 03 2024-03-000772030003901 553312;Virement recu;Revenus et rentrees d'argent;Salaires;;+1708.23;27/03/2024;27/03/2024;0
+27/03/2024;BDE JUNIA BORDE;CB BDE JUNIA BORDE FACT 250324;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;25/03/2024;27/03/2024;0
+27/03/2024;TOQUE CUIVREE;CB TOQUE CUIVREE FACT 240324;;;Carte bancaire;Alimentation;Alimentation - autre;-8.70;;24/03/2024;27/03/2024;0
+27/03/2024;GALETT AS;CB GALETT AS FACT 230324;;;Carte bancaire;Shopping et services;Shopping et services - autre;-10.50;;23/03/2024;27/03/2024;0
+26/03/2024;LES PETITS PAINS DE LOUISE;CB LES PETITS PAIN FACT 240324;;;Carte bancaire;Alimentation;Alimentation - autre;-7.06;;24/03/2024;26/03/2024;0
+25/03/2024;ESSO;CB ESSO BEGLES FACT 240324;;;Carte bancaire;Transports;Carburant;-50.25;;24/03/2024;25/03/2024;0
+25/03/2024;SARL March;CB SARL March FACT 230324;;;Carte bancaire;Alimentation;Restaurant;-7.50;;23/03/2024;25/03/2024;0
+23/03/2024;TAVERNE DE TALE;CB TAVERNE DE TALE FACT 210324;;;Carte bancaire;Alimentation;Restaurant;-20.70;;21/03/2024;23/03/2024;0
+20/03/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 180324;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;18/03/2024;20/03/2024;0
+20/03/2024;NOUS ANTI GASPI;CB NOUS ANTI GASPI FACT 180324;;;Carte bancaire;Alimentation;Hyper/supermarche;-10.92;;18/03/2024;20/03/2024;0
+20/03/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 180324;;;Carte bancaire;Alimentation;Petit commercant;-3.81;;18/03/2024;20/03/2024;0
+20/03/2024;ELECLERC;CB E.LECLERC WEB FACT 170324;;;Carte bancaire;Alimentation;Hyper/supermarche;-116.10;;17/03/2024;20/03/2024;0
+18/03/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2407817K10252743;VIREMENT PARENTS-17032024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+5000.00;18/03/2024;18/03/2024;0
+18/03/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 160324;;;Carte bancaire;Alimentation;Petit commercant;-15.75;;16/03/2024;18/03/2024;0
+18/03/2024;HOUSE BURGER;CB HOUSE BURGER FACT 160324;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;16/03/2024;18/03/2024;0
+18/03/2024;L'APOLLO;CB L'APOLLO FACT 160324;;;Carte bancaire;Alimentation;Restaurant;-27.20;;16/03/2024;18/03/2024;0
+18/03/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 150324;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;15/03/2024;18/03/2024;0
+18/03/2024;FOURNIL BELCIER;CB FOURNIL BELCIER FACT 150324;;;Carte bancaire;Alimentation;Alimentation - autre;-5.35;;15/03/2024;18/03/2024;0
+18/03/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 140324;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;14/03/2024;18/03/2024;0
+16/03/2024;BER;CB HUSH HUSH FACT 140324;;;Carte bancaire;Alimentation;Restaurant;-14.00;;14/03/2024;16/03/2024;0
+16/03/2024;TRIPLETTA;CB TRIPLETTA FACT 140324;;;Carte bancaire;Shopping et services;Shopping et services - autre;-16.50;;14/03/2024;16/03/2024;0
+15/03/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;15/03/2024;15/03/2024;0
+15/03/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;15/03/2024;15/03/2024;0
+15/03/2024;ISTANBUL CAFE;CB ISTANBUL CAFE FACT 130324;;;Carte bancaire;Alimentation;Restauration rapide;-6.50;;13/03/2024;15/03/2024;0
+15/03/2024;CHARLES DICKENS;CB CHARLES DICKENS FACT 130324;;;Carte bancaire;Loisirs et vacances;Bar;-12.80;;13/03/2024;15/03/2024;0
+14/03/2024;FOURNIL BELCIER;CB FOURNIL BELCIER FACT 120324;;;Carte bancaire;Alimentation;Alimentation - autre;-5.35;;12/03/2024;14/03/2024;0
+14/03/2024;UGC;CB UGC RESERVATION FACT 110324;;;Carte bancaire;Loisirs et vacances;Expo, musee, cinema;-7.90;;11/03/2024;14/03/2024;0
+13/03/2024;STUDIO FIT 2;PRLV AQUAFIT BORDEAUX;2407217G10318816;2407217G10318816-;Prelevement;Loisirs et vacances;Sport, Gym et Equipement;-67.80;;13/03/2024;13/03/2024;0
+13/03/2024;K0211;CB K0211 FACT 110324;;;Carte bancaire;Alimentation;Restauration rapide;-11.90;;11/03/2024;13/03/2024;0
+13/03/2024;BDE JUNIA BORDE;CB BDE JUNIA BORDE FACT 110324;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;11/03/2024;13/03/2024;0
+13/03/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 110324;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;11/03/2024;13/03/2024;0
+13/03/2024;FOURNIL BELCIER;CB FOURNIL BELCIER FACT 110324;;;Carte bancaire;Alimentation;Alimentation - autre;-4.80;;11/03/2024;13/03/2024;0
+13/03/2024;RESTO KMK LE PO;CB RESTO KMK LE PO FACT 110324;;;Carte bancaire;Alimentation;Restaurant;-4.60;;11/03/2024;13/03/2024;0
+12/03/2024;LA BARAKA;CB LA BARAKA FACT 100324;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;10/03/2024;12/03/2024;0
+12/03/2024;LE P'TIT VELO;CB P'TIT VELO FACT 100324;;;Carte bancaire;Loisirs et vacances;Bar;-13.00;;10/03/2024;12/03/2024;0
+12/03/2024;LIVE CLUB;CB 1988 LIVE CLUB FACT 100324;;;Carte bancaire;Loisirs et vacances;Bar;-2.00;;10/03/2024;12/03/2024;0
+12/03/2024;KEOLIS RENNES;CB KEOLIS RENNES FACT 090324;;;Carte bancaire;Transports;Transports en commun;-5.10;;09/03/2024;12/03/2024;0
+11/03/2024;AVIVA;PRLV Abeille IARD et Sante;2406817G10240059;2406817G10240059-;Prelevement;Banque et assurances;Banque et assurance - autre;-9.58;;11/03/2024;11/03/2024;0
+11/03/2024;PONT LEVIS;CB PONT LEVIS FACT 090324;;;Carte bancaire;Alimentation;Restaurant;-25.30;;09/03/2024;11/03/2024;0
+11/03/2024;LOCO LOCA;CB LOCO LOCA FACT 090324;;;Carte bancaire;Alimentation;Restaurant;-12.73;;09/03/2024;11/03/2024;0
+11/03/2024;LE SCOOP;CB LE SCOOP FACT 090324;;;Carte bancaire;Alimentation;Restauration rapide;-1.60;;09/03/2024;11/03/2024;0
+11/03/2024;POSTER MOOVY;CB POSTER MOOVY FACT 090324;;;Carte bancaire;Logement - maison;Ameublement et appareil;-17.00;;09/03/2024;11/03/2024;0
+11/03/2024;MATTEO MENARD;MATTEO MENARD;2406917BP0067033;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;Shopping et services;Vetements et chaussures;-118.59;;09/03/2024;09/03/2024;0
+11/03/2024;MC DONALD;CB MC DONALD FACT 080324;;;Carte bancaire;Alimentation;Restauration rapide;-17.55;;08/03/2024;11/03/2024;0
+09/03/2024;O'KEBAB;CB O'KEBAB FACT 070324;;;Carte bancaire;Alimentation;Restaurant;-9.00;;07/03/2024;09/03/2024;0
+08/03/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2406717K11407702;PRET CANADA ETUDES-06052023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+127.08;08/03/2024;08/03/2024;0
+07/03/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2406717K11124663;BUDGET ALIMENTATION MARS 2024-07032024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+300.00;07/03/2024;07/03/2024;0
+07/03/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2406717K11124521;LOYER BORDEAUX MARS 2024-07032024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+240.00;07/03/2024;07/03/2024;0
+07/03/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2406617G10731825;2406617G10731825-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;07/03/2024;07/03/2024;0
+07/03/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2406617G10726386;2406617G10726386-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;07/03/2024;07/03/2024;0
+06/03/2024;FREEBOX;PRLV Free Telecom;2406517G11337999;2406517G11337999-;Prelevement;Logement - maison;Internet et telephonie;-39.99;;06/03/2024;06/03/2024;0
+06/03/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2406517K10536066;REMBOURSEMENT PRET ETUDE UCO LICENCE-07122023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+111.00;06/03/2024;06/03/2024;0
+06/03/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2406517K10534391;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+86.00;06/03/2024;06/03/2024;0
+05/03/2024;GC RE ILEK;PRLV GC RE ILEK;2406417G10780077;2406417G10780077-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/03/2024;05/03/2024;0
+05/03/2024;IAM;PRLV Century 21 Cabinet Rollin;2406417G10208100;2406417G10208100-;Prelevement;Logement - maison;Logement - autre;-337.50;;05/03/2024;05/03/2024;0
+05/03/2024;UGC;PRLV UGC ILLIMITE;2406117G12270204;2406117G12270204-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;05/03/2024;05/03/2024;0
+05/03/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2406417K11415684;2222909ACHEVALIER   022024ME-45671667V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+189.08;05/03/2024;05/03/2024;0
+05/03/2024;STATION AVIA;CB STATION AVIA FACT 030324;;;Carte bancaire;Transports;Carburant;-3.70;;03/03/2024;05/03/2024;0
+05/03/2024;KEOLIS TBM DTTP;CB KEOLIS TBM DTTP FACT 030324;;;Carte bancaire;Transports;Transports en commun;-1.80;;03/03/2024;05/03/2024;0
+05/03/2024;LEA;CB LEA FACT 030324;;;Carte bancaire;Shopping et services;Shopping et services - autre;-5.10;;03/03/2024;05/03/2024;0
+05/03/2024;RIDE ET STYLE;CB FREESTYLE FACT 020324;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-47.00;;02/03/2024;05/03/2024;0
+05/03/2024;LA BELLE EN CUI;CB LA BELLE EN CUI FACT 020324;;;Carte bancaire;Alimentation;Hyper/supermarche;-34.05;;02/03/2024;05/03/2024;0
+04/03/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2406417K10390667;BILLET AVION VIETNAM-04032024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+1593.00;04/03/2024;04/03/2024;0
+04/03/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2406117G11457697;2406117G11457697-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;04/03/2024;04/03/2024;0
+04/03/2024;FREE MOBILE;PRLV FREE MOBILE;2406117G11973181;2406117G11973181-;Prelevement;Logement - maison;Internet et telephonie;-15.99;;04/03/2024;04/03/2024;0
+04/03/2024;ALTIBUS.COM;CB ALTIBUS.COM FACT 020324;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-7.20;;02/03/2024;04/03/2024;0
+04/03/2024;SOGEVAB;CB SOGEVAB FACT 020324;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-21.00;;02/03/2024;04/03/2024;0
+04/03/2024;CARREFOUR MONTA;CB CARREFOUR MONTA FACT 010324;;;Carte bancaire;Alimentation;Hyper/supermarche;-7.69;;01/03/2024;04/03/2024;0
+02/03/2024;LE TIVOLI;CB LE TIVOLI FACT 280224;;;Carte bancaire;Alimentation;Restaurant;-17.00;;28/02/2024;02/03/2024;0
+01/03/2024;WINTER;CB WINTER FACT 280224;;;Carte bancaire;Shopping et services;Shopping et services - autre;-56.00;;28/02/2024;01/03/2024;0
+29/02/2024;VIREMENT VERS LIVRET A;VIREMENT VERS LIVRET A;2406017IN0035341;;Virement;Transaction exclue;Virement interne;-1000.00;;29/02/2024;29/02/2024;0
+29/02/2024;LEA;CB LEA FACT 270224;;;Carte bancaire;Shopping et services;Shopping et services - autre;-7.80;;27/02/2024;29/02/2024;0
+29/02/2024;SOGEVAB;CB SOGEVAB FACT 270224;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-21.00;;27/02/2024;29/02/2024;0
+28/02/2024;LEA;CB LEA FACT 260224;;;Carte bancaire;Shopping et services;Shopping et services - autre;-4.80;;26/02/2024;28/02/2024;0
+27/02/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2405817K10074683;SALAIRE 02 2024-03-000772030003301 544979;Virement recu;Revenus et rentrees d'argent;Salaires;;+1202.40;27/02/2024;27/02/2024;0
+27/02/2024;SOC EXPLOI TELEPHER TARENTAISE MAURIENNE;CB SETAM VAL THORE FACT 250224;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-375.00;;25/02/2024;27/02/2024;0
+27/02/2024;RELAY340679SV;CB RELAY340679SV FACT 250224;;;Carte bancaire;Loisirs et vacances;Livres, Magazines;-4.20;;25/02/2024;27/02/2024;0
+27/02/2024;PAUL LYON VH;CB PAUL LYON VH FACT 250224;;;Carte bancaire;Alimentation;Restauration rapide;-8.60;;25/02/2024;27/02/2024;0
+26/02/2024;ALTIBUS.COM;CB ALTIBUS.COM FACT 240224;;;Carte bancaire;Loisirs et vacances;Loisirs et vacances - autre;-8.40;;24/02/2024;26/02/2024;0
+23/02/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 210224;;;Carte bancaire;Transports;Transports en commun;-3.20;;21/02/2024;23/02/2024;0
+23/02/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 210224;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;21/02/2024;23/02/2024;0
+22/02/2024;WILLIS TOWERS WATSON F;VIR SEPA WILLIS TOWERS WATSON F;2405217K10429950;0000000125700625;Virement recu;Sante;Mutuelle;;+399.91;22/02/2024;22/02/2024;0
+20/02/2024;RETRAIT D'ESPECES;RETRAIT DAB 19-02-13306-025856;;;Retrait d'especes;Loisirs et vacances;Sport, Gym et Equipement;-60.00;;19/02/2024;20/02/2024;0
+20/02/2024;TENNIS CLUB;CB TENNIS CLUB FACT 180224;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-13.00;;18/02/2024;20/02/2024;0
+19/02/2024;SPMG LANGLE THOMAS ET;VIR SEPA SPMG LANGLE THOMAS ET;2405017K10123215;LANGLE THOMAS ET SOPHIE REMBOURSEMENT VENTE AUTO EDOUARD CHEVALIER-VIRTS/65D077E9/20240217;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+185.50;19/02/2024;19/02/2024;0
+19/02/2024;TIER FR RIDE;CB TIER FR RIDE FACT 170224;;;Carte bancaire;Loisirs et vacances;Bar;-5.25;;17/02/2024;19/02/2024;0
+19/02/2024;boulangerie de;CB boulangerie de FACT 160224;;;Carte bancaire;Alimentation;Alimentation - autre;-12.69;;16/02/2024;19/02/2024;0
+19/02/2024;BIO BASTIDE;CB BIO BASTIDE FACT 160224;;;Carte bancaire;Alimentation;Hyper/supermarche;-25.33;;16/02/2024;19/02/2024;0
+19/02/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 160224;;;Carte bancaire;Transports;Transports en commun;-3.20;;16/02/2024;19/02/2024;0
+19/02/2024;SPAR SUPERMARCH;CB SPAR SUPERMARCH FACT 160224;;;Carte bancaire;Alimentation;Hyper/supermarche;-16.85;;16/02/2024;19/02/2024;0
+19/02/2024;100 PRESSION;CB 100 PRESSION FACT 160224;;;Carte bancaire;Alimentation;Restaurant;-9.00;;16/02/2024;19/02/2024;0
+19/02/2024;VIAND MENUTS;CB VIAND MENUTS FACT 160224;;;Carte bancaire;Alimentation;Alimentation - autre;-10.13;;16/02/2024;19/02/2024;0
+17/02/2024;ELECLERC;CB E.LECLERC WEB FACT 150224;;;Carte bancaire;Alimentation;Hyper/supermarche;-83.55;;15/02/2024;17/02/2024;0
+17/02/2024;BOULANGERIE;CB BOULANGERIE FACT 150224;;;Carte bancaire;Alimentation;Alimentation - autre;-4.90;;15/02/2024;17/02/2024;0
+16/02/2024;UGC;CB UGC RESERVATION FACT 130224;;;Carte bancaire;Loisirs et vacances;Expo, musee, cinema;-7.90;;13/02/2024;16/02/2024;0
+15/02/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;15/02/2024;15/02/2024;0
+15/02/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;15/02/2024;15/02/2024;0
+15/02/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 130224;;;Carte bancaire;Transports;Transports en commun;-3.20;;13/02/2024;15/02/2024;0
+15/02/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 130224;;;Carte bancaire;Alimentation;Restauration rapide;-0.25;;13/02/2024;15/02/2024;0
+15/02/2024;NYX CAFESSOUBIR;CB NYX CAFESSOUBIR FACT 130224;;;Carte bancaire;Alimentation;Restauration rapide;-0.25;;13/02/2024;15/02/2024;0
+15/02/2024;DECAT;CB DECAT FACT 130224;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-70.00;;13/02/2024;15/02/2024;0
+15/02/2024;BlaBlaCar;CB BlaBlaCar FACT 130224;;;Carte bancaire;Transports;Trains, avions et ferrys;-43.99;;13/02/2024;15/02/2024;0
+15/02/2024;BlaBlaCar;CB BlaBlaCar FACT 130224;;;Carte bancaire;Transports;Trains, avions et ferrys;-19.49;;13/02/2024;15/02/2024;0
+14/02/2024;LW-SNCF CONNECT;CB LW-SNCF CONNECT FACT 120224;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-42.80;;12/02/2024;14/02/2024;0
+14/02/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 120224;;;Carte bancaire;Transports;Transports en commun;-3.20;;12/02/2024;14/02/2024;0
+14/02/2024;BlaBlaCar Bus;CB BlaBlaCar Bus FACT 120224;;;Carte bancaire;Transports;Trains, avions et ferrys;-39.99;;12/02/2024;14/02/2024;0
+13/02/2024;LA CANTINE DE BDC;CB BDC ANGERS FACT 110224;;;Carte bancaire;Alimentation;Restaurant;-6.40;;11/02/2024;13/02/2024;0
+13/02/2024;MOTARD OPTICIEN LUNETIER;CB MOTARD LUNETIER FACT 100224;;;Carte bancaire;Sante;Opticien;-482.00;;10/02/2024;13/02/2024;0
+13/02/2024;FNAC;CB FNAC FACT 100224;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-6.90;;10/02/2024;13/02/2024;0
+13/02/2024;SORTIE RALLIEME;CB SORTIE RALLIEME FACT 100224;;;Carte bancaire;Transports;Peage et Stationnement;-0.70;;10/02/2024;13/02/2024;0
+13/02/2024;TONTON FOCH;CB TONTON FOCH FACT 100224;;;Carte bancaire;Loisirs et vacances;Bar;-4.20;;10/02/2024;13/02/2024;0
+13/02/2024;SELARL PHARMACIE DU RALLIEMENT;CB PHIE RALLIEMENT FACT 100224;;;Carte bancaire;Sante;Pharmacie;-6.00;;10/02/2024;13/02/2024;0
+12/02/2024;CB BlaBlaCar;CB BlaBlaCar;;DONT FRAIS DE COMM.    0,00 EUR-;Carte bancaire;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+29.79;12/02/2024;12/02/2024;0
+12/02/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2404317K10325218;BUDGET ALIMENTATION FEVRIER 2924-10022024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+300.00;12/02/2024;12/02/2024;0
+12/02/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2404317K10324857;LOYER BORDEAUX FEVRIER 2024-11022024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+240.00;12/02/2024;12/02/2024;0
+12/02/2024;AVIVA;PRLV Abeille IARD et Sante;2403917G11172858;2403917G11172858-;Prelevement;Banque et assurances;Banque et assurance - autre;-9.58;;12/02/2024;12/02/2024;0
+12/02/2024;CAISSE LECLERC;CB CAISSE LECLERC FACT 110224;;;Carte bancaire;Transports;Peage et Stationnement;-3.00;;11/02/2024;12/02/2024;0
+12/02/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 090224;;;Carte bancaire;Transports;Transports en commun;-1.80;;09/02/2024;12/02/2024;0
+12/02/2024;BlaBlaCar;CB BlaBlaCar FACT 090224;;;Carte bancaire;Transports;Trains, avions et ferrys;-25.99;;09/02/2024;12/02/2024;0
+10/02/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 080224;;;Carte bancaire;Shopping et services;Cadeaux et dons;-19.00;;08/02/2024;10/02/2024;0
+10/02/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 080224;;;Carte bancaire;Transports;Transports en commun;-1.80;;08/02/2024;10/02/2024;0
+10/02/2024;ROMA PIZZA;CB ROMA PIZZA FACT 080224;;;Carte bancaire;Alimentation;Restauration rapide;-11.33;;08/02/2024;10/02/2024;0
+08/02/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2403817K10387387;PRET CANADA ETUDES-06052023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+127.08;08/02/2024;08/02/2024;0
+08/02/2024;KEOLIS TBM DTTT;CB KEOLIS TBM DTTT FACT 060224;;;Carte bancaire;Transports;Transports en commun;-1.80;;06/02/2024;08/02/2024;0
+08/02/2024;BlaBlaCar;CB BlaBlaCar FACT 060224;;;Carte bancaire;Transports;Trains, avions et ferrys;-40.19;;06/02/2024;08/02/2024;0
+08/02/2024;BlaBlaCar;CB BlaBlaCar FACT 060224;;;Carte bancaire;Transports;Trains, avions et ferrys;-29.79;;06/02/2024;08/02/2024;0
+07/02/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2403717G10427660;2403717G10427660-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;07/02/2024;07/02/2024;0
+07/02/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2403717G10465199;2403717G10465199-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;07/02/2024;07/02/2024;0
+07/02/2024;RETRAIT D'ESPECES;RETRAIT DAB 06-02-15589-54231;;;Retrait d'especes;A categoriser - sortie d'argent;Retrait d'especes - a categoriser;-20.00;;06/02/2024;07/02/2024;0
+06/02/2024;FREEBOX;PRLV Free Telecom;2403617G11444225;2403617G11444225-;Prelevement;Logement - maison;Internet et telephonie;-39.99;;06/02/2024;06/02/2024;0
+06/02/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2403617K10637268;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+86.00;06/02/2024;06/02/2024;0
+06/02/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2403617K10636315;REMBOURSEMENT PRET ETUDE UCO LICENCE-07122023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+111.00;06/02/2024;06/02/2024;0
+05/02/2024;IAM;PRLV Century 21 Cabinet Rollin;2403317G10346182;2403317G10346182-;Prelevement;Logement - maison;Logement - autre;-337.50;;05/02/2024;05/02/2024;0
+05/02/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2403317G12394760;2403317G12394760-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;05/02/2024;05/02/2024;0
+05/02/2024;GC re ILEK;PRLV GC re ILEK;2403317G10036894;2403317G10036894-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/02/2024;05/02/2024;0
+05/02/2024;UGC;PRLV UGC ILLIMITE;2403217G11833124;2403217G11833124-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-10.00;;05/02/2024;05/02/2024;0
+05/02/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2403317K11363724;2222909ACHEVALIER   012024ME-45337094V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+283.54;05/02/2024;05/02/2024;0
+05/02/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 020224;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;02/02/2024;05/02/2024;0
+05/02/2024;L'APOLLO;CB L'APOLLO FACT 020224;;;Carte bancaire;Alimentation;Restaurant;-27.20;;02/02/2024;05/02/2024;0
+02/02/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 310124;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.20;;31/01/2024;02/02/2024;0
+01/02/2024;FREE MOBILE;PRLV FREE MOBILE;2403117G10142924;2403117G10142924-;Prelevement;Logement - maison;Internet et telephonie;-15.99;;01/02/2024;01/02/2024;0
+01/02/2024;LA DISTILLERIE;CB CARNAVAL CAFE FACT 300124;;;Carte bancaire;Loisirs et vacances;Bar;-7.50;;30/01/2024;01/02/2024;0
+01/02/2024;LA DISTILLERIE;CB CARNAVAL CAFE FACT 300124;;;Carte bancaire;Loisirs et vacances;Bar;-14.00;;30/01/2024;01/02/2024;0
+31/01/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 290124;;;Carte bancaire;Shopping et services;Cadeaux et dons;-0.60;;29/01/2024;31/01/2024;0
+31/01/2024;Veja Fair Trade;CB Veja Fair Trade FACT 290124;;;Carte bancaire;Shopping et services;Vetements et chaussures;-80.00;;29/01/2024;31/01/2024;0
+30/01/2024;CARREFOUR MARKET;CB CARREFOURMARKET FACT 270124;;;Carte bancaire;Alimentation;Hyper/supermarche;-38.25;;27/01/2024;30/01/2024;0
+30/01/2024;LA DISTILLERIE;CB CARNAVAL CAFE FACT 260124;;;Carte bancaire;Loisirs et vacances;Bar;-10.00;;26/01/2024;30/01/2024;0
+29/01/2024;SUEZ EAU FRANCE;VIR SEPA SUEZ EAU FRANCE;2402917K10022409;SALAIRE 01 2024-03-000772030002901 536769;Virement recu;Revenus et rentrees d'argent;Salaires;;+1594.35;29/01/2024;29/01/2024;0
+29/01/2024;DECATHLON;CB DECATHLON 0219 FACT 270124;;;Carte bancaire;Loisirs et vacances;Sport, Gym et Equipement;-79.20;;27/01/2024;29/01/2024;0
+29/01/2024;AU PANIER GOURM;CB AU PANIER GOURM FACT 260124;;;Carte bancaire;Alimentation;Restauration rapide;-8.00;;26/01/2024;29/01/2024;0
+27/01/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 250124;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.40;;25/01/2024;27/01/2024;0
+25/01/2024;RAPID COUTURE;CB RAPID COUTURE FACT 230124;;;Carte bancaire;Logement - maison;Ameublement et appareil;-10.80;;23/01/2024;25/01/2024;0
+25/01/2024;CARREFOUR MARKET;CB CARREFOURMARKET FACT 230124;;;Carte bancaire;Alimentation;Hyper/supermarche;-32.90;;23/01/2024;25/01/2024;0
+24/01/2024;PIZZA GIULIA;CB PIZZA GIULIA FACT 220124;;;Carte bancaire;Alimentation;Restauration rapide;-7.25;;22/01/2024;24/01/2024;0
+24/01/2024;BDE JUNIA BDX;CB BDE JUNIA BDX FACT 220124;;;Carte bancaire;Shopping et services;Cadeaux et dons;-1.00;;22/01/2024;24/01/2024;0
+23/01/2024;EHGT;CB TRUFFAUT MERIAD FACT 200124;;;Carte bancaire;Shopping et services;Shopping et services - autre;-18.26;;20/01/2024;23/01/2024;0
+23/01/2024;UGC;CB UGC RESERVATION FACT 200124;;;Carte bancaire;Loisirs et vacances;Expo, musee, cinema;-7.70;;20/01/2024;23/01/2024;0
+23/01/2024;BRICO FLOKEV;CB BRICO FLOKEV FACT 200124;;;Carte bancaire;Alimentation;Hyper/supermarche;-19.80;;20/01/2024;23/01/2024;0
+22/01/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 200124;;;Carte bancaire;Alimentation;Petit commercant;-41.31;;20/01/2024;22/01/2024;0
+22/01/2024;BIO BURGER;CB BIO BURGER FACT 190124;;;Carte bancaire;Alimentation;Restauration rapide;-15.30;;19/01/2024;22/01/2024;0
+20/01/2024;LE SUR MESURE;CB LE SUR MESURE FACT 180124;;;Carte bancaire;Loisirs et vacances;Bar;-19.50;;18/01/2024;20/01/2024;0
+18/01/2024;CSK FOOD;CB CSK FOOD FACT 160124;;;Carte bancaire;Alimentation;Restauration rapide;-14.80;;16/01/2024;18/01/2024;0
+17/01/2024;CARREFOUR CITY;CB CARREFOUR CITY FACT 140124;;;Carte bancaire;Alimentation;Hyper/supermarche;-8.86;;14/01/2024;17/01/2024;0
+16/01/2024;BRICO FLOKEV;CB BRICO FLOKEV FACT 130124;;;Carte bancaire;Alimentation;Hyper/supermarche;-5.95;;13/01/2024;16/01/2024;0
+15/01/2024;COTISATIONS BANCAIRES;COTISATION OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;-32.60;;15/01/2024;15/01/2024;0
+15/01/2024;REMISE COTISATIONS;REM OFFRE CONFORT;;;Frais bancaires;Banque et assurances;Frais bancaires;;+21.60;15/01/2024;15/01/2024;0
+15/01/2024;AUCHAN 0029M;CB AUCHAN 0029M FACT 130124;;;Carte bancaire;Alimentation;Hyper/supermarche;-7.41;;13/01/2024;15/01/2024;0
+15/01/2024;NOUS ANTI GASPI;CB NOUS ANTI GASPI FACT 130124;;;Carte bancaire;Alimentation;Hyper/supermarche;-17.49;;13/01/2024;15/01/2024;0
+15/01/2024;BIO BASTIDE;CB BIO BASTIDE FACT 130124;;;Carte bancaire;Alimentation;Hyper/supermarche;-32.08;;13/01/2024;15/01/2024;0
+15/01/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 130124;;;Carte bancaire;Alimentation;Petit commercant;-36.61;;13/01/2024;15/01/2024;0
+15/01/2024;RAPID COUTURE;CB RAPID COUTURE FACT 120124;;;Carte bancaire;Logement - maison;Ameublement et appareil;-28.00;;12/01/2024;15/01/2024;0
+15/01/2024;BORDEAUX EPICUR;CB BORDEAUX EPICUR FACT 120124;;;Carte bancaire;Logement - maison;Ameublement et appareil;-132.73;;12/01/2024;15/01/2024;0
+13/01/2024;NYX MELCHIOR;CB NYX MELCHIOR FACT 110124;;;Carte bancaire;Alimentation;Restauration rapide;-2.50;;11/01/2024;13/01/2024;0
+11/01/2024;SARL AGENCE DE VOYAGE;VIR SEPA SARL AGENCE DE VOYAGE;2401117K10473811;RBT TROP VERSE SU C1101221-MR CHEVALIER;Virement recu;A categoriser - rentree d'argent;Virement recu - a categoriser;;+7.00;11/01/2024;11/01/2024;0
+11/01/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2401117K10270869;LOGEMENT BORDEAUX JANVIER 2024-11012024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+240.00;11/01/2024;11/01/2024;0
+11/01/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2401117K10270868;BUDGET ALIMENTATION JANVIER 2023-11012024;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+300.00;11/01/2024;11/01/2024;0
+11/01/2024;AU BON COIN;CB AU BON COIN FACT 090124;;;Carte bancaire;Alimentation;Restauration rapide;-5.00;;09/01/2024;11/01/2024;0
+11/01/2024;BOULANGERIE;CB BOULANGERIE FACT 090124;;;Carte bancaire;Alimentation;Alimentation - autre;-2.60;;09/01/2024;11/01/2024;0
+10/01/2024;AVIVA;PRLV Abeille IARD et Sante;2400817G10112630;2400817G10112630-;Prelevement;Banque et assurances;Banque et assurance - autre;-62.33;;10/01/2024;10/01/2024;0
+09/01/2024;ADEO LEROY MERL;CB ADEO LEROY MERL FACT 070124;;;Carte bancaire;Logement - maison;Travaux - Entretien;-12.16;;07/01/2024;09/01/2024;0
+09/01/2024;BRICO FLOKEV;CB BRICO FLOKEV FACT 060124;;;Carte bancaire;Alimentation;Hyper/supermarche;-34.30;;06/01/2024;09/01/2024;0
+09/01/2024;CARREFOUR CITY;CB CARREFOUR CITY FACT 060124;;;Carte bancaire;Alimentation;Hyper/supermarche;-7.04;;06/01/2024;09/01/2024;0
+08/01/2024;QUENTIN BESLOT;QUENTIN BESLOT;2400817BP0006209;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-21.00;;08/01/2024;08/01/2024;0
+08/01/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2400517G11098194;2400517G11098194-;Prelevement;Banque et assurances;Banque et assurance - autre;-86.03;;08/01/2024;08/01/2024;0
+08/01/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2400517G11087672;2400517G11087672-;Prelevement;Banque et assurances;Banque et assurance - autre;-111.08;;08/01/2024;08/01/2024;0
+08/01/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2400517K10456857;PRET CAISSE EPARGNE TAUX 0-03012021;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+86.00;08/01/2024;08/01/2024;0
+08/01/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2400517K10457435;REMBOURSEMENT PRET ETUDE UCO LICENCE-07122023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+111.00;08/01/2024;08/01/2024;0
+08/01/2024;MR OU MME CHEVALIER JE;VIR SEPA MR OU MME CHEVALIER JE;2400517K10457161;PRET CANADA ETUDES-06052023;Virement recu;Revenus et rentrees d'argent;Revenus et rentrees d'argent - autre;;+127.08;08/01/2024;08/01/2024;0
+08/01/2024;SARL AGENCE DE VOYAGES ROBIN;SARL AGENCE DE VOYAGES ROBIN;2400717BP0059800;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-1600.00;;07/01/2024;07/01/2024;0
+08/01/2024;BIO BORDEAUX;CB BIO BORDEAUX FACT 060124;;;Carte bancaire;Alimentation;Petit commercant;-33.96;;06/01/2024;08/01/2024;0
+08/01/2024;Maxi Zoo Boulia;CB Maxi Zoo Boulia FACT 060124;;;Carte bancaire;Alimentation;Petit commercant;-5.69;;06/01/2024;08/01/2024;0
+08/01/2024;Maxi Zoo Boulia;CB Maxi Zoo Boulia FACT 060124;;;Carte bancaire;Alimentation;Petit commercant;-73.32;;06/01/2024;08/01/2024;0
+08/01/2024;RELAIS FNAC;CB RELAIS FNAC FACT 050124;;;Carte bancaire;Shopping et services;High-Tech/Electromenager;-25.95;;05/01/2024;08/01/2024;0
+08/01/2024;SALON VOGUE;CB SALON VOGUE FACT 050124;;;Carte bancaire;Shopping et services;Coiffeurs et soins du corps;-52.80;;05/01/2024;08/01/2024;0
+08/01/2024;UBER EATS;CB UBER EATS FACT 050124;;;Carte bancaire;Alimentation;Restaurant;-18.94;;05/01/2024;08/01/2024;0
+06/01/2024;FRANCE CREANCES;FRANCE CREANCES;2400617BP0016990;VIREMENT DE M CHEVALIER EDOUARD-VIREMENT DE M CHEVALIER EDOUARD;Virement;A categoriser - sortie d'argent;Virement emis - a categoriser;-304.93;;06/01/2024;06/01/2024;0
+05/01/2024;GC re ILEK;PRLV GC re ILEK;2400417G12627501;2400417G12627501-;Prelevement;Juridique et administratif;Juridique et administratif - autre;-49.00;;05/01/2024;05/01/2024;0
+05/01/2024;IAM;PRLV Century 21 Cabinet Rollin;2400417G10632094;2400417G10632094-;Prelevement;Logement - maison;Logement - autre;-337.50;;05/01/2024;05/01/2024;0
+05/01/2024;FREEBOX;PRLV Free Telecom;2400417G14302158;2400417G14302158-;Prelevement;Logement - maison;Internet et telephonie;-39.99;;05/01/2024;05/01/2024;0
+05/01/2024;UGC;PRLV UGC ILLIMITE;2400417G14274134;2400417G14274134-;Prelevement;Loisirs et vacances;Expo, musee, cinema;-17.90;;05/01/2024;05/01/2024;0
+05/01/2024;CAF DE LA GIRONDE;VIR SEPA CAF DE LA GIRONDE;2400417K11184902;2222909ACHEVALIER   122023ME-45006077V16;Virement recu;Revenus et rentrees d'argent;Aides et allocations;;+193.00;05/01/2024;05/01/2024;0
+04/01/2024;CEBPL;PRLV CE BRETAGNE PAYS DE LOIRE;2400317G11100857;2400317G11100857-;Prelevement;Banque et assurances;Banque et assurance - autre;-127.08;;04/01/2024;04/01/2024;0
+04/01/2024;CD-BD;CB CD BD FACT 020124;;;Carte bancaire;Shopping et services;Shopping et services - autre;-20.00;;02/01/2024;04/01/2024;0
+03/01/2024;FREE MOBILE;PRLV FREE MOBILE;2400217G11779362;2400217G11779362-;Prelevement;Logement - maison;Internet et telephonie;-15.99;;03/01/2024;03/01/2024;0
+03/01/2024;SORANJOU;CB SORANJOU FACT 301223;;;Carte bancaire;Alimentation;Restaurant;-23.60;;30/12/2023;03/01/2024;0
+03/01/2024;parenthese inte;CB parenthese inte FACT 291223;;;Carte bancaire;Shopping et services;Shopping et services - autre;-193.00;;29/12/2023;03/01/2024;0
+03/01/2024;ACADEMIE BIERE;CB ACADEMIE BIERE FACT 291223;;;Carte bancaire;Alimentation;Restaurant;-3.30;;29/12/2023;03/01/2024;0
+03/01/2024;PUB DU RALLIEME;CB PUB DU RALLIEME FACT 291223;;;Carte bancaire;Alimentation;Restaurant;-4.00;;29/12/2023;03/01/2024;0
+03/01/2024;LE PAS SAGE;CB LE PAS SAGE FACT 291223;;;Carte bancaire;Loisirs et vacances;Bar;-25.20;;29/12/2023;03/01/2024;0
